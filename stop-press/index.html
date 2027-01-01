@@ -1,0 +1,1777 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Stop press</title>
+<meta name="claude:search" content="A forehead guessing party game, similar to Heads Up! or charades. Trivia decks cover geography, capitals, art, music, food, movies, TV, slogans, 1990s and 2000s nostalgia, weird laws, fashion and several US places, plus a silent act-it-out round, a one-word-clue round and celebrities doing silly things. Flip the phone or swipe: down for correct, up to pass. Bright yellow tabloid look.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffd21f">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Stop press">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{--sun:#ffd21f;--ink:#16130c;--pink:#d9005f;--blue:#1238d6}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;color-scheme:light;background:var(--sun);color:var(--ink);font:500 16px/1.45 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;border:0;cursor:pointer;min-height:44px;touch-action:manipulation}
+:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+#home{max-width:1040px;margin:auto;padding:14px 18px 40px}
+.top{display:flex;justify-content:flex-end;min-height:36px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;text-align:center}
+.hero h1{font-size:clamp(42px,13vw,76px)}
+.hero p{margin:8px auto 0;max-width:34em}
+.hero svg{display:block;width:min(100%,400px);margin:auto}
+.decks{display:grid;gap:10px;grid-template-columns:repeat(2,minmax(0,1fr));margin:20px 0}
+.deck{background:var(--c);color:#fff;border-radius:16px;padding:16px;text-align:left;min-height:108px;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.deck:active{transform:scale(.98)}
+.deck b{font:400 clamp(15px,4.5vw,19px)/1.1 "Dela Gothic One",Impact,sans-serif}
+.deck:first-child{grid-column:1/-1}.deck:first-child b{font-size:27px}
+@media(max-width:799px){.deck:last-child:nth-child(even){grid-column:1/-1}}
+@media(max-width:799px){.deck:last-child:nth-child(even){grid-column:1/-1}}
+@media(max-width:799px){.deck:last-child:nth-child(even){grid-column:1/-1}}
+@media(max-width:799px){.deck:last-child:nth-child(even){grid-column:1/-1}}
+.opts{display:grid;gap:14px}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.row span{margin-right:auto;font-weight:700}
+.pill{background:#fff;border-radius:99px;padding:0 18px}
+.pill[aria-pressed=true]{background:var(--ink);color:#fff}
+#tiltNote,#install{margin:0}
+@media(min-width:800px){.hero{grid-template-columns:1fr 1fr;align-items:center;text-align:left}.hero p{margin-left:0}.decks{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+<main id="home">
+ <div class="top"><claude-share></claude-share></div>
+ <header class="hero">
+  <div><h1>Stop press</h1><p>Phone on your forehead. Friends read the question or make up their own clues. You guess the answer.</p></div>
+  <svg viewBox="0 0 400 270" role="img" aria-label="A player holding a phone to their forehead with a mystery card on it">
+   <circle cx="200" cy="170" r="150" fill="#ffb300"/>
+   <path d="M60 270c8-52 60-72 140-72s132 20 140 72z" fill="#1238d6"/><path d="M200 198c80 0 132 20 140 72H250c10-30-10-62-50-72z" fill="#0c279b"/>
+   <path d="M172 180h56v34q-28 26-56 0z" fill="#a85a32"/>
+   <path d="M126 108q0-72 74-72t74 72v26q0 70-74 70t-74-70z" fill="#c9733f"/><path d="M216 37q58 8 58 71v26q0 66-66 70 40-20 40-78 0-56-32-89z" fill="#a85a32"/>
+   <path d="M116 112Q104 14 200 12t84 100q-8-34-24-50H140q-16 16-24 50z" fill="#2a1410"/>
+   <path d="M152 136q14-13 28 0M220 136q14-13 28 0" stroke="#16130c" stroke-width="6" fill="none" stroke-linecap="round"/>
+   <path d="M166 160h68q-4 32-34 32t-34-32z" fill="#5c0a1e"/><path d="M171 160h58l-3 9h-52z" fill="#fff"/><path d="M182 187q18-12 36 0-18 9-36 0z" fill="#ff5d7a"/>
+   <path d="M70 262Q38 170 88 92l24 12q-30 68-8 150z" fill="#c9733f"/><path d="M330 262q32-92-18-170l-24 12q30 68 8 150z" fill="#a85a32"/>
+   <rect x="86" y="34" width="228" height="86" rx="15" fill="#16130c"/><rect x="94" y="41" width="212" height="72" rx="9" fill="#d9005f"/><path d="M94 104V50q0-9 9-9h120z" fill="#ed2f82"/>
+   <text x="200" y="89" text-anchor="middle" font-family="Dela Gothic One,Impact,sans-serif" font-size="34" fill="#fff">Who? What?</text>
+   <path d="M82 66q-13 4-6 17l20 4v-16zM318 66q13 4 6 17l-20 4v-16z" fill="#c9733f"/>
+   <path d="M34 60l22 12M24 100h26M366 60l-22 12M376 100h-26" stroke="#d9005f" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+ </header>
+ <nav class="decks" id="decks" aria-label="Decks"></nav>
+ <section class="opts">
+  <div class="row" id="times"><span>Round length</span></div>
+  <div class="row"><span>Controls</span><button class="pill" id="tilt" aria-pressed="false">Turn on flip</button></div>
+  <p id="tiltNote" role="status">Swipe down when you get it, swipe up to pass.</p>
+  <p id="install" hidden><b>Put it on your Home Screen:</b> in Safari, tap Share, then Add to Home Screen. Open it from the icon and it fills the screen and works offline.</p>
+ </section>
+</main>
+
+<style>
+#sheet{position:fixed;inset:0;background:#16130ccc;display:grid;place-items:center;padding:18px;overflow:auto}
+#sheet>div{background:#fff;border-radius:20px;padding:22px;max-width:420px;width:100%}
+#sheet h2{font-size:26px}#sheet ol{padding-left:22px;margin:14px 0}#sheet li{margin:8px 0}
+#sheet button{width:100%;min-height:54px;border-radius:14px;font-weight:700;margin-top:10px;background:#f1ede0}
+#sheet #copy{background:var(--pink);color:#fff}#url{display:block;font-size:14px;overflow-wrap:anywhere;user-select:all;-webkit-user-select:all}
+</style>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetT" hidden><div>
+ <h2 id="sheetT">Flipping needs Safari</h2>
+ <ol><li>Copy the link below.</li><li>Open Safari and paste it in the address bar. Sign in to Claude if asked.</li><li>Pick a deck and tap Allow for motion.</li></ol>
+ <span id="url">https://claude.ai/artifact/2rsYaZRyzVnK8r3tUtWVzE</span>
+ <button id="copy">Copy link</button><button id="swipe">Play here with swipes</button>
+</div></div>
+
+<style>
+#game{position:fixed;inset:0;background:var(--c,#d9005f);color:#fff;touch-action:none;user-select:none;-webkit-user-select:none;overflow:hidden}
+#stage{position:absolute;left:50%;top:50%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:18px 34px;text-align:center}
+#game.over{background:#c4122f;animation:over .65s 3}@keyframes over{0%,60%{background:#c4122f}61%,100%{background:#16130c}}
+#game.good{background:#08783c}#game.pass{background:#b34700}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:20px;font-weight:700}
+#clock{font-size:40px;font-variant-numeric:tabular-nums}
+#quit{background:#0003;border-radius:99px;padding:0 18px;font-size:16px}
+#mid{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;overflow:hidden}
+#word{max-width:100%;text-wrap:balance}
+#clue{font-size:clamp(17px,3vmax,26px);max-width:36em;text-wrap:balance}
+#foot{display:flex;justify-content:center;gap:12px;min-height:44px;align-items:center}
+#foot button{background:#0003;border-radius:99px;padding:0 24px}
+</style>
+<section id="game" hidden aria-label="Round"><div id="stage">
+ <div class="bar"><button id="quit">Quit</button><span id="clock" class="big"></span><span id="score"></span></div>
+ <div id="mid"><div id="word" class="big" aria-live="assertive"></div><div id="clue"></div></div>
+ <div id="foot"><button id="bPass">Pass</button><button id="bGood">Got it</button></div>
+</div></section>
+
+<style>
+#done{max-width:680px;margin:auto;padding:24px 18px 40px}
+#done header{text-align:center}#total{font-size:clamp(100px,34vw,170px);color:var(--pink)}
+#list{list-style:none;padding:0;margin:20px 0;background:#fff;border-radius:16px;overflow:hidden}
+#list li{padding:13px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}
+#list li+li{border-top:2px solid var(--sun)}
+#list b{font-size:18px}#list small{grid-column:1/-1;font-size:15px}
+#list i{font-style:normal;font-weight:700;color:#08783c}#list .p i{color:#b34700}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:10px}.go button{background:var(--ink);color:#fff;border-radius:14px;min-height:56px;font-weight:700}.go button+button{background:#fff;color:var(--ink)}
+</style>
+<main id="done" hidden><header><div id="total" class="big"></div><h2 id="verdict"></h2></header>
+ <div class="go" style="margin-top:20px"><button id="again">Next player</button><button id="back">Change deck</button></div>
+ <ul id="list"></ul></main>
+
+<script>
+{
+// Edit cards here: [answer, question friends read aloud].
+const DECKS=[
+{id:'all',name:'Mix it up',note:'Every trivia deck, shuffled',c:'#16130c'},
+{id:"act",name:"Act it out",c:'#b3541e',note:"No talking, just acting",rule:"Act it out: no talking, no sounds.",cards:[
+	["Changing a diaper", "Hold your nose"],
+	["Walking a huge dog", "You are not in charge here"],
+	["Parallel parking", "Look over your shoulder and panic"],
+	["Milking a cow", "Sit low, both hands"],
+	["Putting on skinny jeans", "Jump, wiggle, lie down"],
+	["Getting stuck in an elevator", "Press every button"],
+	["Stepping on a LEGO", "Silent screaming only"],
+	["Brushing your teeth", "Don’t forget to spit"],
+	["Riding a mechanical bull", "One hand in the air"],
+	["A sloth", "Very, very slowly"],
+	["A T. rex making a bed", "Tiny arms"],
+	["Flamingo", "One leg"],
+	["Penguin", "Arms down, waddle"],
+	["Gorilla", "Beat your chest"],
+	["Kangaroo", "Box and hop"],
+	["A chicken laying an egg", "Look surprised at the end"],
+	["A cat knocking over a glass", "Keep eye contact"],
+	["Spider web to the face", "You were just walking along"],
+	["Proposing marriage", "Down on one knee"],
+	["Walking down the aisle", "Someone is crying"],
+	["Giving birth", "Breathe. Push."],
+	["Airport security", "Shoes off, arms up"],
+	["Flight attendant", "Point to the exits"],
+	["Rowing a boat", "Then start sinking"],
+	["Surfing", "Catch it, then wipe out"],
+	["Bowling", "Gutter ball"],
+	["Golf", "Look for the ball a long time"],
+	["Synchronized swimming", "Hold your breath and smile"],
+	["Ice skating for the first time", "Hold onto the wall"],
+	["Weightlifting", "Chalk your hands first"],
+	["Yoga", "Fall out of the pose"],
+	["Boxing", "Shadowbox, then get knocked out"],
+	["Arm wrestling", "You are losing"],
+	["Sumo wrestling", "Stomp first"],
+	["Fishing", "The fish is enormous"],
+	["Karaoke", "Really feel the ballad"],
+	["DJ", "One headphone, one hand up"],
+	["Air guitar", "Finish by smashing it"],
+	["Playing the drums", "Big solo"],
+	["Conducting an orchestra", "Use a chopstick as the baton"],
+	["Robot dance", "Then run out of battery"],
+	["Moonwalk", "Backward, smoothly"],
+	["Limbo", "How low can you go"],
+	["Titanic", "Arms out at the front of the ship"],
+	["The Lion King", "Lift up the baby"],
+	["Spaghetti", "Slurp"],
+	["Eating hot wings", "It gets worse"],
+	["Corn on the cob", "Like a typewriter"],
+	["Brain freeze", "Blame the milkshake"],
+	["Chopsticks for beginners", "Keep dropping it"],
+	["Opening a stuck jar", "Try everything, then hand it over"],
+	["Assembling IKEA furniture", "Check the instructions upside down"],
+	["Mowing the lawn", "Pull the cord a few times"],
+	["Changing a light bulb", "Then get a shock"],
+	["Plunging a toilet", "Step back when it splashes"],
+	["Taking a selfie", "Forty-seven tries"],
+	["Zombie", "Arms out, drag a foot"],
+	["Vampire", "Cape over the face"],
+	["Mime", "Trapped in a box"],
+	["Magician", "Saw someone in half"],
+	["Statue of Liberty", "Torch up"],
+	["Sneezing", "A long, long build-up"],
+	["Sleepwalking", "Raid the fridge"],
+	["Hangover", "The sun is your enemy"],
+	["Mosquito", "Then get slapped"],
+	["Haunted house", "Walk in slowly"],
+	["Getting your chest waxed", "One strip at a time"],
+	["Dog getting a rectal thermometer", "Betrayal"],
+	["A seagull stealing fries", "No remorse"],
+	["Peeing in a wetsuit", "Look peaceful"],
+	["Turtle stuck on its back", "Somebody help"],
+	["Colonoscopy prep", "Run. Run again."],
+	["A goose chasing you", "It is personal"]]},
+{id:"oneword",name:"One word each",c:'#1f6f78',note:"Single-word clues only",rule:"Each friend gives one word at a time. Nothing else.",cards:[
+	["Beach", "Stuck? Sand. Towel. Tide."],
+	["Wedding", "Stuck? Vows. Ring. Cake."],
+	["Airport", "Stuck? Gate. Luggage. Delay."],
+	["Dentist", "Stuck? Drill. Floss. Cavity."],
+	["Snowman", "Stuck? Carrot. Frosty. Melt."],
+	["Hangover", "Stuck? Headache. Regret. Gatorade."],
+	["Vampire", "Stuck? Fangs. Garlic. Cape."],
+	["Campfire", "Stuck? Marshmallow. Smoke. Logs."],
+	["Elevator", "Stuck? Buttons. Floors. Awkward."],
+	["Birthday", "Stuck? Candles. Age. Wish."],
+	["Lifeguard", "Stuck? Whistle. Pool. Rescue."],
+	["Honeymoon", "Stuck? Newlyweds. Resort. Romance."],
+	["Casino", "Stuck? Chips. Vegas. Dealer."],
+	["Mirror", "Stuck? Reflection. Selfie. Vanity."],
+	["Thunder", "Stuck? Lightning. Boom. Storm."],
+	["Ghost", "Stuck? Boo. Sheet. Haunted."],
+	["Detective", "Stuck? Clues. Sherlock. Magnifying."],
+	["Pirate", "Stuck? Parrot. Hook. Treasure."],
+	["Mermaid", "Stuck? Tail. Ariel. Ocean."],
+	["Astronaut", "Stuck? Helmet. Moon. NASA."],
+	["Cowboy", "Stuck? Lasso. Boots. Rodeo."],
+	["Ballerina", "Stuck? Tutu. Toes. Nutcracker."],
+	["Babysitter", "Stuck? Kids. Bedtime. Teenager."],
+	["Plumber", "Stuck? Pipes. Leak. Mario."],
+	["Therapist", "Stuck? Couch. Feelings. Childhood."],
+	["Landlord", "Stuck? Rent. Lease. Deposit."],
+	["Roommate", "Stuck? Dishes. Dorm. Rent."],
+	["Mother-in-law", "Stuck? Spouse. Opinions. Thanksgiving."],
+	["Divorce", "Stuck? Lawyer. Split. Custody."],
+	["Prom", "Stuck? Corsage. Limo. Tuxedo."],
+	["Detention", "Stuck? Breakfast. Trouble. School."],
+	["Library", "Stuck? Books. Shh. Overdue."],
+	["Gym", "Stuck? Weights. Sweat. Membership."],
+	["Traffic", "Stuck? Jam. Honking. Rush."],
+	["Roller coaster", "Stuck? Loop. Scream. Six."],
+	["Sunburn", "Stuck? Red. Peeling. Aloe."],
+	["Umbrella", "Stuck? Rain. Rihanna. Open."],
+	["Pillow", "Stuck? Sleep. Fluffy. Fight."],
+	["Scarecrow", "Stuck? Straw. Oz. Birds."],
+	["Skunk", "Stuck? Stinky. Stripe. Spray."],
+	["Octopus", "Stuck? Eight. Ink. Suckers."],
+	["Giraffe", "Stuck? Neck. Spots. Tall."],
+	["Porcupine", "Stuck? Quills. Ouch. Spiky."],
+	["Popsicle", "Stuck? Stick. Frozen. Drip."],
+	["Burrito", "Stuck? Chipotle. Wrap. Beans."],
+	["Avocado", "Stuck? Pit. Toast. Green."],
+	["Lobster", "Stuck? Maine. Butter. Claws."],
+	["Champagne", "Stuck? Bubbles. Toast. Cork."],
+	["Tattoo", "Stuck? Ink. Needle. Permanent."],
+	["Mustache", "Stuck? Lip. Selleck. Movember."],
+	["Wig", "Stuck? Hair. Drag. Fake."],
+	["Snoring", "Stuck? Loud. Nose. Sleep."],
+	["Blind date", "Stuck? Stranger. Setup. Dinner."],
+	["Ghosting", "Stuck? Ignored. Dating. Vanish."],
+	["Passport", "Stuck? Stamps. Travel. Customs."],
+	["Jury duty", "Stuck? Court. Civic. Twelve."],
+	["Taxes", "Stuck? April. IRS. Refund."],
+	["Garage sale", "Stuck? Driveway. Junk. Bargains."],
+	["Time machine", "Stuck? DeLorean. Past. Travel."],
+	["Treasure map", "Stuck? X. Buried. Pirate."],
+	["Quicksand", "Stuck? Sinking. Trapped. Desert."],
+	["Karate", "Stuck? Belt. Chop. Dojo."],
+	["Porta-potty", "Stuck? Festival. Smelly. Blue."],
+	["Nudist beach", "Stuck? Naked. Sand. Sunscreen."],
+	["Wedgie", "Stuck? Underwear. Bully. Yank."],
+	["Whoopee cushion", "Stuck? Fart. Prank. Sit."],
+	["Taxidermy", "Stuck? Stuffed. Dead. Deer."],
+	["Colonoscopy", "Stuck? Camera. Fifty. Behind."]]},
+{id:"celeb",name:"Celebrity doing what?",c:'#b0125b',note:"Describe it or act it out",rule:"Get the celebrity and what they’re doing. Describe it or act it out.",cards:[
+	["Timothée Chalamet skiing", "Little mustache, big slopes"],
+	["Taylor Swift eating a taco", "The shell breaks immediately"],
+	["The Rock doing ballet", "Tiny tutu"],
+	["Snoop Dogg doing taxes", "Very relaxed about the deadline"],
+	["Gordon Ramsay at a drive-thru", "The fries are RAW"],
+	["Oprah at a garage sale", "You get a lamp! You get a lamp!"],
+	["Beyoncé changing a tire", "The wind machine is still on"],
+	["Morgan Freeman ordering pizza", "Narrate every topping"],
+	["Arnold Schwarzenegger doing yoga", "“I’ll be back... pain”"],
+	["Kim Kardashian camping", "No outlet for the ring light"],
+	["Kanye West parallel parking", "He won’t let you finish"],
+	["Martha Stewart robbing a bank", "The note is in calligraphy"],
+	["Jeff Goldblum milking a cow", "Uh... finds a way"],
+	["Nicolas Cage at the dentist", "Full screaming"],
+	["Cher on a treadmill", "If she could turn back time"],
+	["Drake at a petting zoo", "Gets emotional about a goat"],
+	["Rihanna stuck in the rain", "You’d think she’d have one"],
+	["Lady Gaga buying meat", "For dinner or for a dress?"],
+	["Keanu Reeves losing his bus", "He knows about buses"],
+	["Tom Cruise missing a flight", "He’ll just run there"],
+	["Leonardo DiCaprio ice fishing", "Still not enough room on the ice"],
+	["Matthew McConaughey babysitting", "All right, all right, bedtime"],
+	["Owen Wilson seeing a whale", "Wow"],
+	["Christopher Walken telling a bedtime story", "Strange. Pauses."],
+	["Adam Sandler at a wedding", "Basketball shorts"],
+	["Will Ferrell at spin class", "Too much enthusiasm"],
+	["Jennifer Coolidge on a boat", "Something feels off about these people"],
+	["Meryl Streep playing beer pong", "Oscar-worthy form"],
+	["Danny DeVito dunking", "With help"],
+	["Shaq in a tiny car", "Knees by the ears"],
+	["LeBron James on a pogo stick", "Mind the ceiling"],
+	["Tom Brady eating a cheeseburger", "First one ever"],
+	["Serena Williams swatting a fly", "Ace"],
+	["Tiger Woods playing mini golf", "The windmill wins"],
+	["Simone Biles in an airplane seat", "Sticks the landing"],
+	["Usain Bolt in line at the DMV", "The slowest day of his life"],
+	["Michael Jordan at bingo", "And he took that personally"],
+	["Mike Tyson knitting", "Delicate work"],
+	["Harry Styles at Home Depot", "Feather boa in the lumber aisle"],
+	["Justin Bieber shoveling snow", "He’s Canadian, he’s got this"],
+	["Post Malone at a spa", "Cucumbers over the face tattoos"],
+	["Billie Eilish at a pool party", "Hoodie stays on"],
+	["Dolly Parton driving a monster truck", "Wig never moves"],
+	["Elton John gardening", "Rhinestone gloves"],
+	["Mariah Carey in July", "Waiting. It’s almost time."],
+	["Ozzy Osbourne at a salad bar", "Confused"],
+	["Paris Hilton mopping", "What is this thing?"],
+	["Guy Fieri at a silent retreat", "He can’t do it"],
+	["Martha Stewart and Snoop Dogg hiking", "The snacks are special"],
+	["Jeff Bezos waiting for a package", "It says “delivered”"],
+	["Mark Zuckerberg drinking water", "Very normal. Very human."],
+	["Elon Musk stuck in an elevator", "He could dig a tunnel"],
+	["Bill Nye at a magic show", "Explains every trick"],
+	["Steve Harvey reading the wrong name", "Again"],
+	["Bob Ross painting a fence", "Happy little pickets"],
+	["Jack Black in a library", "Cannot whisper"],
+	["Ryan Gosling assembling IKEA furniture", "Shirt optional"],
+	["Zendaya bowling", "Best-dressed in rental shoes"],
+	["Pedro Pascal on a roller coaster", "Laughing, then crying"],
+	["Sabrina Carpenter reaching a high shelf", "Platform boots help"],
+	["Danny DeVito stuck in a playground slide", "Somebody call the fire department"],
+	["Gordon Ramsay eating cat food", "It needs salt"],
+	["Oprah wrestling an alligator", "YOU get a gator!"],
+	["Shaq riding a miniature horse", "The horse is fine"],
+	["Snoop Dogg judging a goat beauty pageant", "He takes it very seriously"],
+	["Martha Stewart at a demolition derby", "The car has throw pillows"]]},
+{id:"akumal",name:"Snorkeling in Akumal",c:'#00707a',cards:[
+	["Green sea turtle", "Which gentle giant grazes on the grass in Akumal Bay?"],
+	["Loggerhead", "Which turtle is named for its huge noggin?"],
+	["Hawksbill", "Which turtle has a beak like a bird of prey?"],
+	["Place of the turtles", "What does “Akumal” mean in Mayan?"],
+	["Seagrass", "What do the turtles eat for breakfast, lunch and dinner?"],
+	["Southern stingray", "What flat animal hides in the sand, so you shuffle your feet?"],
+	["Spotted eagle ray", "Which polka-dotted fish flaps by like a bird?"],
+	["Barracuda", "Which long silver fish follows you and shows its teeth?"],
+	["Parrotfish", "Which colorful fish eats coral and poops sand?"],
+	["Blue tang", "Which fish is Dory’s Caribbean cousin?"],
+	["Sergeant major", "Which little striped fish has a military rank?"],
+	["Trumpetfish", "Which skinny fish floats nose down, named for an instrument?"],
+	["Moray eel", "What pokes its head out of the rocks with its mouth open?"],
+	["Nurse shark", "Which sleepy shark lies on the bottom and sounds medical?"],
+	["Lionfish", "Which spiky, venomous invader do divers spear on sight?"],
+	["Octopus", "What has three hearts and squeezes into any crack?"],
+	["Caribbean reef squid", "What hovers in a line and changes color as you swim up?"],
+	["Remora", "Which fish hitches a ride stuck to a turtle’s shell?"],
+	["Pufferfish", "What swells into a spiky ball when it’s scared?"],
+	["Queen conch", "Which giant snail lives in the pink shell you hold to your ear?"],
+	["Spiny lobster", "Which crustacean here has long antennae but no big claws?"],
+	["Brain coral", "Which round coral looks like it’s thinking?"],
+	["Fire coral", "What stings like crazy and isn’t really a coral?"],
+	["Sea fan", "Which purple, lacy thing waves back and forth on the reef?"],
+	["Sargassum", "What brown, stinky seaweed ruins beach day?"],
+	["Yal-Ku Lagoon", "Which Akumal inlet mixes fresh and salt water for snorkelers?"],
+	["Cenote", "What is a swimming hole in a collapsed limestone cave called?"],
+	["Foggy mask", "What do you fix by spitting in it?"],
+	["Life jacket", "What do the bay guides make you wear?"],
+	["Pelican", "Which bird dive-bombs the water next to you?"],
+	["Iguana", "Which lizard sunbathes by the beach bar?"],
+	["Coati", "Which long-nosed raccoon cousin will steal your lunch?"]]},
+{id:"slogans",name:"Logos & slogans",c:'#a01c2c',cards:[
+	["McDonald’s", "“I’m lovin’ it”"],
+	["Nike", "“Just do it”"],
+	["Burger King", "“Have it your way”"],
+	["Subway", "“Eat fresh”"],
+	["KFC", "“Finger lickin’ good”"],
+	["Taco Bell", "“Think outside the bun”"],
+	["Wendy’s", "“Where’s the beef?”"],
+	["Arby’s", "“We have the meats”"],
+	["Dunkin’", "America runs on what?"],
+	["Red Bull", "“Gives you wings”"],
+	["Mountain Dew", "“Do the...”"],
+	["Gatorade", "“Is it in you?”"],
+	["Dos Equis", "Which beer had “the most interesting man in the world”?"],
+	["Budweiser", "Which “King of Beers” made “Whassup?” famous?"],
+	["Corona", "“Find your beach”"],
+	["Maxwell House", "“Good to the last drop”"],
+	["Folgers", "“The best part of waking up...”"],
+	["Skittles", "“Taste the rainbow”"],
+	["M&M’s", "“Melts in your mouth, not in your hands”"],
+	["Snickers", "“You’re not you when you’re hungry”"],
+	["Kit Kat", "“Give me a break”"],
+	["Lay’s", "“Betcha can’t eat just one”"],
+	["Pringles", "“Once you pop, the fun don’t stop”"],
+	["Frosted Flakes", "“They’re gr-r-reat!”"],
+	["Rice Krispies", "“Snap! Crackle! Pop!”"],
+	["Trix", "“Silly rabbit...”"],
+	["Lucky Charms", "“They’re magically delicious”"],
+	["Wheaties", "“The breakfast of champions”"],
+	["Energizer", "Whose bunny “keeps going and going”?"],
+	["Duracell", "Which battery has a copper top?"],
+	["State Farm", "“Like a good neighbor...”"],
+	["Allstate", "“You’re in good hands”"],
+	["GEICO", "“15 minutes could save you 15 percent”"],
+	["Farmers", "“We are... bum ba-dum bum bum bum bum”"],
+	["Liberty Mutual", "“Only pay for what you need”"],
+	["Progressive", "Which insurance company has Flo?"],
+	["Aflac", "Which insurance company has a yelling duck?"],
+	["Verizon", "“Can you hear me now? Good.”"],
+	["Capital One", "“What’s in your wallet?”"],
+	["Mastercard", "“For everything else, there’s...”"],
+	["Visa", "“It’s everywhere you want to be”"],
+	["American Express", "“Don’t leave home without it”"],
+	["Apple", "“Think different”"],
+	["L’Oréal", "“Because you’re worth it”"],
+	["Maybelline", "“Maybe she’s born with it”"],
+	["Old Spice", "“The man your man could smell like”"],
+	["Gillette", "“The best a man can get”"],
+	["Head & Shoulders", "Which shampoo promises no more dandruff flakes?"],
+	["Bounty", "“The quicker picker-upper”"],
+	["Charmin", "Which toilet paper has cartoon bears?"],
+	["BMW", "“The ultimate driving machine”"],
+	["Toyota", "“Let’s go places”"],
+	["Subaru", "“Love. It’s what makes a car a...”"],
+	["Chevrolet", "“Like a rock”"],
+	["De Beers", "“A diamond is forever”"],
+	["Las Vegas", "“What happens here, stays here”"],
+	["Home Depot", "“How doers get more done”"],
+	["Target", "“Expect more. Pay less.”"],
+	["Walmart", "“Save money. Live better.”"],
+	["Staples", "“That was easy”"],
+	["Motel 6", "“We’ll leave the light on for you”"],
+	["Men’s Wearhouse", "“You’re gonna like the way you look”"],
+	["Jared", "“He went to...!”"],
+	["Kay Jewelers", "“Every kiss begins with...”"],
+	["Toys “R” Us", "“I don’t wanna grow up”"],
+	["Starbucks", "Which company’s logo is a two-tailed mermaid?"],
+	["Michelin", "Whose mascot is a man made of tires?"],
+	["FedEx", "Whose logo hides an arrow between two letters?"],
+	["Amazon", "Whose logo has a smile pointing from A to Z?"],
+	["Baskin-Robbins", "Whose logo hides the number 31?"],
+	["Toblerone", "Which chocolate’s logo hides a bear in a mountain?"],
+	["NBC", "Which network has a rainbow peacock?"],
+	["Got milk?", "Which two-word ad showed celebrities with white mustaches?"],
+	["HeadOn", "“Apply directly to the forehead!”"],
+	["Squatty Potty", "Which bathroom stool’s ad had a unicorn pooping ice cream?"],
+	["Shake Weight", "Which workout gadget’s ad looked extremely inappropriate?"],
+	["Snuggie", "Which blanket with sleeves made families look like a cult?"],
+	["Chia Pet", "“Ch-ch-ch-...”"],
+	["Life Alert", "“I’ve fallen, and I can’t get up!”"],
+	["The Clapper", "“Clap on! Clap off!”"],
+	["Puppy Monkey Baby", "What three-part creature licked a guy in a 2016 Super Bowl ad?"],
+	["Quiznos", "Which sub chain’s ads had screaming, singing rodents in hats?"],
+	["Poo-Pourri", "Which spray do you use before you go?"]]},
+{id:"nostalgia",name:"Millennial nostalgia",c:'#8a2f7a',cards:[
+	["Beanie Babies", "Which plush toys did your parents swear would be worth a fortune?"],
+	["Furby", "Which owl-like toy woke up talking in the closet?"],
+	["Polly Pocket", "Which tiny doll lived in a plastic compact?"],
+	["Bratz", "Which big-lipped dolls had snap-off feet?"],
+	["American Girl", "Which pricey dolls came with a book about their era?"],
+	["Easy-Bake Oven", "Which toy baked brownies with a light bulb?"],
+	["Skip-It", "Which toy spun around your ankle and counted?"],
+	["Moon Shoes", "Which mini trampolines strapped to your feet?"],
+	["Razor scooter", "Which folding ride smashed everyone’s ankles?"],
+	["Heelys", "Which sneakers had wheels in the heel?"],
+	["Slip ’N Slide", "Which wet yellow sheet gave everyone lawn burns?"],
+	["Super Soaker", "Which pump water gun ruled the summer?"],
+	["Nerf gun", "What shoots foam darts?"],
+	["Pogs", "What cardboard discs did kids stack and slam?"],
+	["Silly Bandz", "Which shaped rubber bracelets got banned in schools?"],
+	["Livestrong bracelet", "Which yellow wristband did everyone wear in 2004?"],
+	["Gel pens", "What did you use to write on black paper?"],
+	["Lisa Frank", "Whose folders had rainbow dolphins and tigers?"],
+	["Trapper Keeper", "Which binder closed with loud Velcro?"],
+	["Scholastic Book Fair", "Where did you blow lunch money on posters and erasers?"],
+	["The Oregon Trail", "In which computer game did you die of dysentery?"],
+	["Kid Pix", "In which art program did you blow up your drawing?"],
+	["Mavis Beacon", "Who taught you to type?"],
+	["Game Boy", "Which handheld needed four AA batteries?"],
+	["Nintendo 64", "Which console had a three-pronged controller?"],
+	["GoldenEye", "In which 007 game did you ban your friend from playing Oddjob?"],
+	["Guitar Hero", "Which game had five colored fret buttons?"],
+	["Dance Dance Revolution", "Which game had you stomping on arrows?"],
+	["Wii", "Which console sent remotes flying into TVs?"],
+	["Motorola Razr", "Which skinny flip phone did everyone want in hot pink?"],
+	["Sidekick", "Which phone’s screen flipped around to show a keyboard?"],
+	["T9", "What did you call typing on a number pad?"],
+	["Burned CD", "What did you make your crush, labeled in Sharpie?"],
+	["Walkman", "What played cassettes on your hip?"],
+	["Blockbuster", "Where did you rent movies on Friday night?"],
+	["Be kind, rewind", "What did the sticker on a VHS tape say?"],
+	["Dunkaroos", "Which snack had cookies and a tub of frosting?"],
+	["Gushers", "Which fruit snack squirted juice?"],
+	["Fruit by the Foot", "Which candy unrolled for three feet?"],
+	["Lunchables", "Which boxed lunch made you a tiny cold pizza?"],
+	["Capri Sun", "Which drink pouch was impossible to stab with a straw?"],
+	["Surge", "Which neon green soda was basically banned by moms?"],
+	["Bagel Bites", "What could you eat anytime, with pizza on it?"],
+	["Limited Too", "Where did tween girls shop for glitter and inflatable chairs?"],
+	["Claire’s", "Where did everyone get their ears pierced?"],
+	["KB Toys", "Which toy store was in every mall?"],
+	["Frosted tips", "Which hairstyle did every boy band member have?"],
+	["Butterfly clips", "What tiny plastic insects held up your hair?"],
+	["Body glitter", "What did you roll on before the school dance?"],
+	["Low-rise jeans", "Which pants kept everyone from sitting down?"],
+	["Popped collar", "What did preppy guys do with two polos at once?"],
+	["Dial-up", "What internet screeched while your mom was on the phone?"],
+	["Disposable camera", "What had 27 shots and no previews?"],
+	["Gak", "Which Nickelodeon goo was mostly for making fart noises?"],
+	["Purple ketchup", "What cursed condiment did Heinz sell in the early 2000s?"],
+	["Sky Dancers", "Which flying dolls were recalled for hitting kids in the face?"],
+	["Garbage Pail Kids", "Which gross trading cards made fun of Cabbage Patch dolls?"],
+	["Sea-Monkeys", "Which mail-order “pets” were really just brine shrimp?"],
+	["JNCO jeans", "Which pants were wide enough to hide a family in?"],
+	["Y2K", "Why did people stock up on canned beans in 1999?"]]},
+{id:"laws",name:"Weird laws",c:'#3c4f2f',cards:[
+	["Chewing gum", "What can’t you sell in Singapore?"],
+	["Durian", "Which stinky fruit is banned on Singapore’s trains?"],
+	["Guinea pig", "In Switzerland, which pet can’t legally live alone?"],
+	["Kinder Surprise", "Which chocolate egg with a toy inside is banned in the US?"],
+	["Haggis", "Which Scottish dish is the US banned for containing lung?"],
+	["High heels", "What shoes are banned at Greece’s ancient sites?"],
+	["Pigeons", "In Venice, what can you be fined for feeding?"],
+	["Goldfish bowl", "In Rome, what round home is illegal for a pet?"],
+	["Running out of gas", "What can get you fined on Germany’s Autobahn?"],
+	["Cow", "In Britain, being drunk in charge of what animal is illegal?"],
+	["Salmon", "In Britain, which fish can’t you handle “in suspicious circumstances”?"],
+	["A suit of armor", "What can’t you wear into Britain’s Parliament?"],
+	["Whales", "In Britain, which giant animals belong to the Crown if they wash up?"],
+	["TV license", "What must Brits pay for to watch live BBC?"],
+	["Voting", "What can Australians be fined for not doing?"],
+	["Beer", "Which drink was banned in Iceland until 1989?"],
+	["Dogs", "Which pets were banned in Reykjavik until the 1980s?"],
+	["Cats", "Which pets are banned on the Arctic islands of Svalbard?"],
+	["Baby names", "What must parents in Denmark pick from an approved list?"],
+	["Reincarnation", "Tibetan lamas need China’s permission to do what?"],
+	["Television", "What did Bhutan ban until 1999?"],
+	["Waistline", "In Japan, employers must have workers’ what measured each year?"],
+	["Pennies", "In Canada, a store can refuse more than 25 of what old coin?"],
+	["Bigfoot", "In Skamania County, Washington, it’s illegal to kill whom?"],
+	["Billboards", "What roadside ads are banned in Hawaii?"],
+	["Snakes", "Which pets are illegal in Hawaii?"],
+	["Ferrets", "Which furry pets are illegal in California?"],
+	["Pumping gas", "What can’t drivers do for themselves in New Jersey?"],
+	["Fried chicken", "In Gainesville, Georgia, what must you eat with your hands?"],
+	["Christmas", "Which holiday did Puritans in Massachusetts ban in 1659?"],
+	["Duel", "Kentucky officials must swear they’ve never fought in what?"],
+	["Margarine", "In Wisconsin, a restaurant can’t swap butter for what unless you ask?"],
+	["Happy hour", "What bar deal is illegal in Massachusetts?"],
+	["Clothesline", "In Vermont, nobody can stop you from hanging up what?"],
+	["Prohibition", "What did America call its 1920s ban on alcohol?"],
+	["Jaywalking", "What is crossing in the middle of the street called?"],
+	["Pinball", "Which arcade game was illegal in New York City until 1976?"],
+	["Dwarf tossing", "Which bar “sport” did Florida ban in 1989?"],
+	["Ketchup", "Which condiment did France limit in school cafeterias?"],
+	["Camouflage", "What clothing can tourists not wear in Barbados?"],
+	["Sliced bread", "Which bakery item did the US ban for two months in 1943?"],
+	["Barbie", "Which 2023 movie did Vietnam ban over a map?"],
+	["Pig", "Which farm animal did a French town execute for murder in 1386?"],
+	["A dead pope", "Who was dug up, dressed and put on trial in Rome in 897?"],
+	["Dead person", "In France, who can you legally marry with the president’s OK?"],
+	["Dying", "What did the mayor of an Italian town ban when the cemetery was full?"],
+	["Beards", "What did Peter the Great tax in Russia?"],
+	["Urine", "What smelly liquid did Roman emperor Vespasian tax?"],
+	["Windows", "Which part of a house did England tax, so people bricked them up?"]]},
+{id:"geo",name:"Geography",c:'#1238d6',cards:[
+	["Lake Huron", "Which Great Lake sits between Michigan and Ontario?"],
+	["Lake Ontario", "Which Great Lake does Niagara Falls flow into?"],
+	["Crater Lake", "What is the deepest lake in the United States, in a dead volcano?"],
+	["Great Salt Lake", "Which Utah lake is saltier than the ocean?"],
+	["Lake Como", "Which Italian lake is George Clooney’s neighborhood?"],
+	["Lake Geneva", "Which lake is shared by Switzerland and France?"],
+	["Loch Ness", "Which Scottish lake is famous for a monster?"],
+	["Dead Sea", "Which salty lake is the lowest place on land?"],
+	["Aral Sea", "Which Central Asian lake nearly dried up?"],
+	["Red Sea", "Which sea lies between Egypt and Saudi Arabia?"],
+	["Aegean Sea", "Which sea separates Greece from Turkey?"],
+	["Baltic Sea", "Which sea lies between Sweden and Estonia?"],
+	["Sargasso Sea", "Which sea has no coast at all?"],
+	["Hudson Bay", "Which giant Canadian bay is home to polar bears?"],
+	["Chesapeake Bay", "What is the largest estuary in the United States?"],
+	["Bay of Bengal", "What is the largest bay in the world?"],
+	["Amazon", "Which river carries more water than any other?"],
+	["Congo", "What is the deepest river in the world?"],
+	["Mississippi", "Which river runs from Minnesota to the Gulf?"],
+	["Colorado River", "Which river carved the Grand Canyon?"],
+	["Rhine", "Which river runs through Switzerland, Germany and the Netherlands?"],
+	["Ganges", "Which river is sacred to Hindus?"],
+	["Euphrates", "Which river paired with the Tigris in Mesopotamia?"],
+	["Zambezi", "Which river feeds Victoria Falls?"],
+	["Thames", "Which river runs through London?"],
+	["Strait of Hormuz", "Which narrow passage does much of the world’s oil pass through?"],
+	["Strait of Magellan", "Which passage cuts through the tip of South America?"],
+	["Panama Canal", "Which waterway links the Atlantic and Pacific?"],
+	["Mount Elbrus", "What is the tallest mountain in Europe, in Russia?"],
+	["Mont Blanc", "What is the highest peak in the Alps?"],
+	["Matterhorn", "Which mountain is on the Toblerone box?"],
+	["Mount Fuji", "What is the highest mountain in Japan?"],
+	["Mount Etna", "Which active volcano is in Sicily?"],
+	["Krakatoa", "Which Indonesian volcano blew up in 1883?"],
+	["Atlas Mountains", "Which range runs across Morocco?"],
+	["Sahara", "What is the largest hot desert in the world?"],
+	["Kalahari", "Which desert covers much of Botswana?"],
+	["Mojave", "Which desert has Joshua trees?"],
+	["Serengeti", "Across which Tanzanian plain do wildebeest migrate?"],
+	["Greenland", "What is the world’s largest island?"],
+	["Madagascar", "Which island has nearly all the world’s lemurs?"],
+	["New Guinea", "What is the second-largest island in the world?"],
+	["Corsica", "On which French island was Napoleon born?"],
+	["Tierra del Fuego", "Which “Land of Fire” is at the bottom of South America?"],
+	["San Marino", "Which tiny republic is surrounded by Italy?"],
+	["Nepal", "Which country has a flag that isn’t a rectangle?"],
+	["Ring of Fire", "What is the loop of volcanoes around the Pacific called?"],
+	["Great Barrier Reef", "What is the largest coral system in the world?"],
+	["Unicorn", "What is the national animal of Scotland?"],
+	["Door to Hell", "What is the nickname of Turkmenistan’s burning gas crater?"],
+	["Swimming pigs", "Which farm animals paddle out to meet boats in the Bahamas?"],
+	["Snake Island", "Which Brazilian island is too full of vipers to visit?"],
+	["Blood Falls", "What is Antarctica’s creepy red waterfall called?"],
+	["Fugging", "What did an Austrian village with a very rude name change it to?"],
+	["Boring", "Which Oregon town is paired with Dull, Scotland?"]]},
+{id:"caps",name:"World capitals",c:'#8a1c1c',cards:[
+	["Paris", "Which capital has the Eiffel Tower?"],
+	["London", "Which capital has Big Ben?"],
+	["Rome", "In which capital can you throw a coin in the Trevi Fountain?"],
+	["Athens", "In which capital is the Parthenon?"],
+	["Berlin", "Which capital was split by a wall until 1989?"],
+	["Amsterdam", "Which capital has canals, bikes and the Anne Frank House?"],
+	["Brussels", "Which capital has a famous statue of a peeing boy?"],
+	["Madrid", "Which capital has the Prado and Real...?"],
+	["Lisbon", "Which capital is known for yellow trams and custard tarts?"],
+	["Vienna", "Which capital is known for waltzes, schnitzel and Mozart?"],
+	["Prague", "Which capital has the Charles Bridge and very cheap beer?"],
+	["Budapest", "Which capital was made by joining two cities across the Danube?"],
+	["Copenhagen", "Which capital has the Little Mermaid statue?"],
+	["Stockholm", "Which capital is a hostage “syndrome” named after?"],
+	["Oslo", "In which capital is the Nobel Peace Prize awarded?"],
+	["Helsinki", "Which Nordic capital is big on saunas?"],
+	["Reykjavik", "Which capital do people fly into for the Blue Lagoon?"],
+	["Dublin", "Which capital has the Guinness brewery and Temple Bar?"],
+	["Edinburgh", "Which capital has a castle and a huge Fringe festival?"],
+	["Moscow", "Which capital has the Kremlin and Red Square?"],
+	["Warsaw", "In which capital was Chopin raised?"],
+	["Cairo", "Which capital is next to the Pyramids of Giza?"],
+	["Nairobi", "Which capital has a national park with lions beside the skyline?"],
+	["Tokyo", "Which capital has the Shibuya crossing?"],
+	["Seoul", "Which capital is home to Gangnam?"],
+	["Beijing", "Which capital has the Forbidden City?"],
+	["Bangkok", "Which capital is “The Hangover Part II” set in?"],
+	["Manila", "Which capital hosted a “Thrilla” between Ali and Frazier?"],
+	["Singapore", "Which city-state has the Marina Bay Sands rooftop pool?"],
+	["Kuala Lumpur", "Which capital has the Petronas Towers?"],
+	["Hanoi", "Which capital was the North’s during the Vietnam War?"],
+	["New Delhi", "Which capital has India Gate?"],
+	["Kathmandu", "Which capital do Everest climbers fly into?"],
+	["Abu Dhabi", "Which capital is an hour or so from Dubai?"],
+	["Canberra", "Which capital was built because Sydney and Melbourne couldn’t agree?"],
+	["Ottawa", "Which capital lets you skate on the Rideau Canal?"],
+	["Mexico City", "Which capital is sinking because it was built on a lake?"],
+	["Havana", "Which capital is full of classic cars and cigars?"],
+	["Kingston", "Which capital is home to the Bob Marley Museum?"],
+	["Nassau", "Which capital do cruise ships visit for the Atlantis resort?"],
+	["Buenos Aires", "Which capital is the birthplace of tango?"],
+	["Lima", "Which capital do people fly into on the way to Machu Picchu?"],
+	["Bogotá", "Which South American capital sits about 8,600 feet up?"],
+	["Santiago", "Which capital has the Andes as a backdrop and great Chilean wine nearby?"],
+	["Vatican City", "Which tiny capital has a cash machine in Latin?"],
+	["La Paz", "Which Bolivian capital sells dried llama fetuses at a Witches’ Market?"],
+	["Bratislava", "Which Slovak capital has a bronze man peeking out of a manhole?"]]},
+{id:"art",name:"Renaissance & modern art",c:'#6b5200',cards:[
+	["The Birth of Venus", "Which Botticelli painting has a goddess on a giant shell?"],
+	["Primavera", "Which Botticelli painting is named for spring?"],
+	["The School of Athens", "Which Raphael fresco is full of philosophers?"],
+	["David", "Which giant marble man stands in Florence’s Accademia?"],
+	["Lady with an Ermine", "In which Leonardo portrait is she holding a furry animal?"],
+	["Salvator Mundi", "Which Leonardo sold for $450 million in 2017?"],
+	["Brunelleschi", "Who designed the dome of Florence’s cathedral?"],
+	["Caravaggio", "Which Italian painted dramatic light, shadow and a murder rap?"],
+	["Artemisia Gentileschi", "Which woman painted Judith beheading a general?"],
+	["Tintoretto", "Which Venetian painter’s name means “little dyer”?"],
+	["Hans Holbein", "Who painted the famous portrait of Henry VIII?"],
+	["Bruegel", "Which Flemish painter loved crowds of peasants and “The Tower of Babel”?"],
+	["Giotto", "Who painted the Arena Chapel in Padua?"],
+	["El Greco", "Which painter in Spain was nicknamed “The Greek”?"],
+	["Chiaroscuro", "What Italian word means strong light and dark?"],
+	["Sfumato", "What smoky blending did Leonardo use on the Mona Lisa?"],
+	["The Louvre", "Which Paris museum has a glass pyramid?"],
+	["The Prado", "Which Madrid museum has “The Garden of Earthly Delights”?"],
+	["Rembrandt", "Who painted “The Night Watch”?"],
+	["Vermeer", "Who painted “Girl with a Pearl Earring”?"],
+	["Paul Cézanne", "Who painted apples and Mont Sainte-Victoire over and over?"],
+	["Paul Gauguin", "Who left France to paint in Tahiti?"],
+	["Georges Seurat", "Who painted a Sunday in the park entirely in dots?"],
+	["Pointillism", "What is painting with tiny dots called?"],
+	["Edgar Degas", "Who painted ballet dancers?"],
+	["Renoir", "Who painted “Luncheon of the Boating Party”?"],
+	["Toulouse-Lautrec", "Who made posters for the Moulin Rouge?"],
+	["Impressionism", "Which movement was named after a Monet sunrise?"],
+	["Auguste Rodin", "Who sculpted “The Thinker”?"],
+	["Guernica", "Which Picasso painting is about a bombed town?"],
+	["Wassily Kandinsky", "Which Russian abstract painter is said to have heard colors?"],
+	["Marc Chagall", "Who painted floating couples and blue goats?"],
+	["The Persistence of Memory", "What is Dalí’s melting clock painting called?"],
+	["Joan Miró", "Which Catalan painter made playful stars and squiggles?"],
+	["Alexander Calder", "Who invented the hanging mobile?"],
+	["Louise Bourgeois", "Who made giant bronze spiders?"],
+	["Norman Rockwell", "Who painted cozy “Saturday Evening Post” covers?"],
+	["Grant Wood", "Who painted “American Gothic”?"],
+	["Nighthawks", "Which Hopper painting shows a diner at night?"],
+	["Dadaism", "Which nonsense art movement began during World War I?"],
+	["Bauhaus", "Which German design school loved clean shapes?"],
+	["Damien Hirst", "Who put a shark in a tank of formaldehyde?"],
+	["Marina Abramović", "Who sat and stared at strangers at MoMA?"],
+	["Christo", "Who wrapped the Reichstag in fabric?"],
+	["Anish Kapoor", "Who made Chicago’s “Bean”?"],
+	["KAWS", "Who makes figures with X’s for eyes?"],
+	["The banana", "What fruit did Maurizio Cattelan tape to a wall?"],
+	["Takashi Murakami", "Who paints smiling rainbow flowers?"],
+	["Poop", "What did artist Piero Manzoni say was in his sealed cans in 1961?"],
+	["Monkey Christ", "What did people call the botched Jesus fresco repair in Spain?"],
+	["Shredder", "What did Banksy hide in a frame to destroy his own painting?"],
+	["Anteater", "Which animal did Salvador Dalí walk through Paris?"],
+	["Invisible sculpture", "What did an Italian artist sell for about $18,000 in 2021?"],
+	["A snake", "In “The Last Judgment,” what is biting Michelangelo’s critic’s privates?"]]},
+{id:"fifth",name:"Fifth grade quiz",c:'#c23b00',cards:[
+	["Uranus", "Which planet spins on its side?"],
+	["Pluto", "Which world was demoted to dwarf planet in 2006?"],
+	["Asteroid belt", "What lies between Mars and Jupiter?"],
+	["Solar eclipse", "What happens when the Moon blocks the Sun?"],
+	["Milky Way", "What is our galaxy called?"],
+	["Chlorophyll", "What makes leaves green?"],
+	["Stomata", "What are the tiny breathing holes in leaves called?"],
+	["Condensation", "What is it called when vapor turns into liquid?"],
+	["Metamorphic", "What type of rock forms under heat and pressure?"],
+	["Fossil", "What do you call the preserved remains of ancient life?"],
+	["Tectonic plates", "What moving slabs cause earthquakes?"],
+	["Friction", "What force slows things that rub together?"],
+	["Inertia", "What keeps an object in motion moving?"],
+	["Femur", "What is the longest bone in the body?"],
+	["Cartilage", "What flexible tissue is in your nose and ears?"],
+	["Liver", "What is the largest internal organ?"],
+	["Retina", "Which part of the eye senses light?"],
+	["Amphibian", "What kind of animal is a salamander?"],
+	["Metamorphosis", "What is it called when a caterpillar becomes a butterfly?"],
+	["Nocturnal", "What do you call animals that are active at night?"],
+	["Omnivore", "What do you call an animal that eats plants and meat?"],
+	["Prime number", "What can only be divided by one and itself?"],
+	["Trapezoid", "What shape has one pair of parallel sides?"],
+	["Obtuse", "What kind of angle is bigger than 90 degrees?"],
+	["Hypotenuse", "What is the longest side of a right triangle?"],
+	["Median", "What is the middle number in a list called?"],
+	["Diameter", "What is the distance across a circle called?"],
+	["Seventy-two", "What is 8 times 9?"],
+	["Thousand", "How many meters are in a kilometer?"],
+	["Sixteen", "How many ounces are in a pound?"],
+	["Adverb", "What part of speech often ends in “-ly”?"],
+	["Antonym", "What is a word that means the opposite?"],
+	["Simile", "What compares two things using “like” or “as”?"],
+	["Alliteration", "What is “Peter Piper picked a peck” an example of?"],
+	["Thomas Jefferson", "Who mainly wrote the Declaration of Independence?"],
+	["Paul Revere", "Who took a midnight ride to warn of the British?"],
+	["Frederick Douglass", "Who escaped slavery and became a great speaker and writer?"],
+	["Gettysburg Address", "Which speech starts “Four score and seven years ago”?"],
+	["Boston Tea Party", "At which protest did colonists dump crates in the harbor?"],
+	["Jamestown", "What was the first lasting English settlement in America?"],
+	["Trail of Tears", "What was the forced march of the Cherokee called?"],
+	["Gold Rush", "What brought the “49ers” to California?"],
+	["Pearl Harbor", "Which attack brought the US into World War II?"],
+	["Alaska", "Which state did the US buy from Russia?"],
+	["Veto", "What is it called when a president rejects a bill?"],
+	["Electoral College", "What group officially elects the president?"],
+	["Wombat", "Which animal poops cubes?"],
+	["Parrot", "Which pet of Andrew Jackson’s reportedly cursed at his funeral?"],
+	["Swamp rabbit", "What animal swam at Jimmy Carter’s fishing boat?"],
+	["Farting", "What did Ben Franklin write a joke science essay about?"],
+	["Molasses", "A giant wave of what flooded Boston in 1919?"],
+	["Emus", "Which birds beat the Australian army in 1932?"],
+	["Horned lizard", "Which reptile squirts blood from its eyes?"],
+	["Sea cucumber", "Which ocean animal shoots its guts out to escape?"]]},
+{id:"music",name:"Music",c:'#7a1fa2',cards:[
+	["Stevie Wonder", "Who sang “Superstition”?"],
+	["Aretha Franklin", "Who sang “Respect”?"],
+	["Fleetwood Mac", "Which band made the album “Rumours”?"],
+	["The Rolling Stones", "Which band sings “Paint It Black”?"],
+	["Led Zeppelin", "Which band made “Stairway to Heaven”?"],
+	["David Bowie", "Who was Ziggy Stardust?"],
+	["Bruce Springsteen", "Who is “The Boss”?"],
+	["Tina Turner", "Who sang “What’s Love Got to Do with It”?"],
+	["Cher", "Who sings “Believe”?"],
+	["Bon Jovi", "Which band made “Livin’ on a Prayer”?"],
+	["AC/DC", "Which band made “Back in Black”?"],
+	["Red Hot Chili Peppers", "Which band sings “Californication”?"],
+	["Green Day", "Which band made “American Idiot”?"],
+	["Oasis", "Which band sings “Wonderwall”?"],
+	["Radiohead", "Which band sings “Creep”?"],
+	["Linkin Park", "Which band sings “In the End”?"],
+	["Destiny’s Child", "Which group sang “Say My Name”?"],
+	["TLC", "Which group sang “No Scrubs”?"],
+	["Shania Twain", "Who sings “Man! I Feel Like a Woman!”?"],
+	["Celine Dion", "Who sings “My Heart Will Go On”?"],
+	["Lauryn Hill", "Who made “The Miseducation of...” herself?"],
+	["Missy Elliott", "Who rapped “Work It” and put her thing down?"],
+	["Tupac", "Which rapper made “California Love” with Dr. Dre?"],
+	["The Notorious B.I.G.", "Which rapper made “Juicy”?"],
+	["Kendrick Lamar", "Which rapper made “Not Like Us”?"],
+	["Cardi B", "Which rapper made “Bodak Yellow”?"],
+	["Megan Thee Stallion", "Which Houston rapper made “Savage”?"],
+	["Doja Cat", "Who sings “Say So”?"],
+	["SZA", "Who sings “Kill Bill”?"],
+	["Frank Ocean", "Who made the album “Blonde”?"],
+	["The Weeknd", "Who sings “Blinding Lights”?"],
+	["Dua Lipa", "Who sings “Levitating”?"],
+	["Post Malone", "Which singer with face tattoos made “Circles”?"],
+	["Bad Bunny", "Which Puerto Rican star made “Tití Me Preguntó”?"],
+	["Shakira", "Which Colombian singer’s hips don’t lie?"],
+	["Lana Del Rey", "Who sings “Summertime Sadness”?"],
+	["Alicia Keys", "Who sings “Fallin’” at the piano?"],
+	["John Mayer", "Who sings “Your Body Is a Wonderland”?"],
+	["Amy Winehouse", "Who sang “Rehab”?"],
+	["Lizzo", "Which flute player sings “Truth Hurts”?"],
+	["Hozier", "Who sings “Take Me to Church”?"],
+	["Noah Kahan", "Which Vermont singer made “Stick Season”?"],
+	["Lil Nas X", "Who made “Old Town Road”?"],
+	["Mozart", "Which composer was a child prodigy from Salzburg?"],
+	["A bat", "What did Ozzy Osbourne bite the head off on stage?"],
+	["His dad’s ashes", "What did Keith Richards say he snorted?"],
+	["Brown M&M’s", "Which candy did Van Halen ban backstage?"],
+	["Meat dress", "What did Lady Gaga wear to the 2010 VMAs?"],
+	["Milli Vanilli", "Which duo gave back a Grammy for not really singing?"],
+	["Swan dress", "What bird outfit did Björk wear to the Oscars?"],
+	["Magnets", "What did Insane Clown Posse ask “How do they work?” about?"]]},
+{id:"food",name:"Food & drink",c:'#08783c',cards:[
+	["Empanada", "What is a stuffed, folded pastry from Latin America called?"],
+	["Pierogi", "What are Polish dumplings called?"],
+	["Naan", "What puffy bread comes with curry?"],
+	["Tikka masala", "Which creamy orange curry is Britain’s favorite?"],
+	["Samosa", "What triangular Indian snack is stuffed with potatoes?"],
+	["Kimchi", "What spicy fermented side comes with Korean barbecue?"],
+	["Bibimbap", "Which Korean rice bowl’s name means “mixed rice”?"],
+	["Tempura", "What light, crispy Japanese batter goes on shrimp?"],
+	["Udon", "What are thick, chewy Japanese noodles called?"],
+	["Edamame", "What green soybeans do you pop out of the pod?"],
+	["Gyro", "What Greek sandwich comes off a spinning spit?"],
+	["Falafel", "What fried balls go in a vegetarian pita?"],
+	["Churro", "What ridged fried dough is rolled in cinnamon sugar?"],
+	["Mole", "What Mexican sauce can include chocolate?"],
+	["Chimichanga", "What is a deep-fried burrito called?"],
+	["Quesadilla", "What is melted cheese in a folded tortilla called?"],
+	["Gnocchi", "What soft Italian dumplings are made from potato?"],
+	["Risotto", "What rice dish do contestants always mess up for Gordon Ramsay?"],
+	["Calzone", "What is a folded-over pizza called?"],
+	["Bruschetta", "What toasted bread starter is topped with tomatoes?"],
+	["Burrata", "Which cheese is creamy when you cut it open?"],
+	["Brie", "Which soft French cheese has a white rind?"],
+	["Gouda", "Which Dutch cheese is often smoked?"],
+	["Roquefort", "Which French blue cheese is aged in caves?"],
+	["Escargot", "What French dish is snails in garlic butter?"],
+	["Foie gras", "What controversial French dish is duck or goose liver?"],
+	["Macaron", "What colorful French almond sandwich cookie costs $4?"],
+	["Schnitzel", "What Austrian dish is meat pounded flat and fried?"],
+	["Bratwurst", "What sausage do you eat at Oktoberfest?"],
+	["Fish and chips", "What British meal comes in newspaper with vinegar?"],
+	["Caviar", "What fancy food is fish eggs?"],
+	["Oysters", "What do people slurp raw from the shell?"],
+	["Calamari", "What is fried squid called?"],
+	["Filet mignon", "What is the most tender cut of steak?"],
+	["Brisket", "Which cut does Texas barbecue smoke all night?"],
+	["Cornbread", "What yellow bread goes with chili?"],
+	["Grits", "What creamy Southern side goes with shrimp?"],
+	["Beignet", "What square doughnut is New Orleans famous for?"],
+	["Mimosa", "What brunch drink is orange juice and champagne?"],
+	["Bloody Mary", "What brunch drink has tomato juice and vodka?"],
+	["Mojito", "What rum drink is full of mint?"],
+	["Piña colada", "What drink do you want if you like getting caught in the rain?"],
+	["Sangria", "What Spanish wine drink has chopped fruit?"],
+	["Sake", "What Japanese drink is made from rice?"],
+	["Cold brew", "What coffee steeps overnight without heat?"],
+	["Maggots", "What lives inside Sardinia’s illegal cheese?"],
+	["Poop coffee", "What pricey drink comes out of a civet cat?"],
+	["Bull testicles", "What are Rocky Mountain oysters, really?"],
+	["Pufferfish", "Which sushi can kill you if the chef messes up?"],
+	["Cheese rolling", "What do people chase down a hill in Gloucester, England?"],
+	["Fermented herring", "Which Swedish canned fish stinks so much people open it outside?"],
+	["Tarantulas", "Which fried spiders are a snack in Cambodia?"]]},
+{id:"movies",name:"Movies",c:'#d9005f',cards:[
+	["The Shining", "In which movie does Jack Nicholson type at a haunted hotel?"],
+	["Psycho", "Which movie has the shower scene?"],
+	["Pulp Fiction", "Which movie has a royale with cheese?"],
+	["Goodfellas", "Which mob movie asks “Funny how?”"],
+	["Fight Club", "Which movie has a first rule about not talking?"],
+	["The Shawshank Redemption", "In which movie does Tim Robbins tunnel out of prison?"],
+	["Interstellar", "In which movie does Matthew McConaughey cry through a wormhole?"],
+	["Oppenheimer", "Which movie is about the father of the atomic bomb?"],
+	["The Wolf of Wall Street", "In which movie does DiCaprio crawl to his Lamborghini?"],
+	["Catch Me If You Can", "In which movie does DiCaprio pose as a pilot?"],
+	["Ocean’s Eleven", "In which movie does George Clooney rob casinos?"],
+	["Jumanji", "Which board game movie starred Robin Williams?"],
+	["Mrs. Doubtfire", "In which movie is Robin Williams a nanny in disguise?"],
+	["Clueless", "Which movie has Cher Horowitz and “As if!”?"],
+	["10 Things I Hate About You", "In which movie does Heath Ledger sing on the bleachers?"],
+	["She’s the Man", "In which movie does Amanda Bynes pretend to be her brother?"],
+	["Napoleon Dynamite", "Which movie says “Vote for Pedro”?"],
+	["Zoolander", "Which movie has Blue Steel?"],
+	["Anchorman", "Which movie has Ron Burgundy?"],
+	["Wedding Crashers", "In which movie do Owen Wilson and Vince Vaughn party uninvited?"],
+	["Talladega Nights", "In which movie is Will Ferrell a race car driver?"],
+	["Hocus Pocus", "Which Halloween movie has the Sanderson sisters?"],
+	["Beetlejuice", "Whose name do you never say three times?"],
+	["Edward Scissorhands", "In which movie does Johnny Depp cut hedges by hand?"],
+	["Up", "In which movie does a house fly with balloons?"],
+	["WALL-E", "Which movie is about a lonely trash robot?"],
+	["Ratatouille", "Which movie has a rat who cooks?"],
+	["Monsters, Inc.", "Which movie has Mike and Sulley?"],
+	["The Incredibles", "Which superhero family has a baby named Jack-Jack?"],
+	["Coco", "Which Pixar movie is about the Day of the Dead?"],
+	["Encanto", "Which movie says “We don’t talk about Bruno”?"],
+	["Inside Out", "Which movie has Joy and Sadness in a girl’s head?"],
+	["Mulan", "Who disguises herself as a soldier to save China?"],
+	["Tangled", "Which Disney movie is about Rapunzel?"],
+	["Despicable Me", "Which movie introduced the Minions?"],
+	["Space Jam", "In which movie does Michael Jordan play with Bugs Bunny?"],
+	["The Parent Trap", "In which movie does Lindsay Lohan play twins?"],
+	["Freaky Friday", "In which movie do a mom and daughter switch bodies?"],
+	["The Princess Diaries", "In which movie is Anne Hathaway secretly royal?"],
+	["Love Actually", "Which Christmas movie has the cue cards at the door?"],
+	["When Harry Met Sally", "Which movie has “I’ll have what she’s having”?"],
+	["Crazy Rich Asians", "Which rom-com is set at a Singapore wedding?"],
+	["Get Out", "Which horror movie has the sunken place?"],
+	["John Wick", "Which hitman goes to war over his dog?"],
+	["Die Hard", "Which action movie do people argue is a Christmas movie?"],
+	["The Terminator", "Which movie says “I’ll be back”?"],
+	["Scream", "Which horror movie asks “What’s your favorite scary movie?”"],
+	["Cast Away", "In which movie is Tom Hanks best friends with a volleyball?"],
+	["Cocaine Bear", "In which movie does a wild animal eat a duffel bag of drugs?"],
+	["Snakes on a Plane", "In which movie is Samuel L. Jackson sick of reptiles at 30,000 feet?"],
+	["Sharknado", "Which movie has a twister full of teeth?"],
+	["Weekend at Bernie’s", "In which movie do two guys party with their dead boss?"],
+	["The Human Centipede", "Which horror movie sews people together?"],
+	["Cats", "Which 2019 musical gave famous people digital fur?"],
+	["Ace Ventura", "Which pet detective climbs out of a fake rhino’s rear end?"]]},
+{id:"pop",name:"TV & pop culture",c:'#006b7d',cards:[
+	["Grey’s Anatomy", "Which hospital show has McDreamy?"],
+	["The Bear", "Which show has everyone yelling “Yes, chef”?"],
+	["Succession", "Which show follows the Roy family?"],
+	["Ted Lasso", "Which show has an American coaching English soccer?"],
+	["The White Lotus", "Which show kills someone at a fancy resort each season?"],
+	["Mad Men", "Which show has Don Draper?"],
+	["Lost", "Which show crashed a plane on a mysterious island?"],
+	["Parks and Recreation", "Which show has Leslie Knope and Ron Swanson?"],
+	["30 Rock", "Which show has Liz Lemon?"],
+	["New Girl", "Which show has Jess, Nick and Schmidt?"],
+	["How I Met Your Mother", "Which show is a dad’s very long story?"],
+	["The Big Bang Theory", "Which show says “Bazinga!”?"],
+	["Modern Family", "Which show has Phil Dunphy and Gloria?"],
+	["Arrested Development", "Which show has the Bluths and a banana stand?"],
+	["Schitt’s Creek", "In which show does a rich family move to a motel?"],
+	["Bridgerton", "Which steamy Netflix show has Lady Whistledown?"],
+	["The Crown", "Which show is about Queen Elizabeth II?"],
+	["Downton Abbey", "Which show has the Crawleys and their servants?"],
+	["Peaky Blinders", "Which show has Birmingham gangsters in flat caps?"],
+	["Gossip Girl", "Which show ends its messages “XOXO”?"],
+	["The O.C.", "Which show has Ryan, Marissa, Seth and Summer?"],
+	["Gilmore Girls", "Which show has a fast-talking mom and daughter in Stars Hollow?"],
+	["One Tree Hill", "Which show has basketball half-brothers Lucas and Nathan?"],
+	["Glee", "Which show is about a high school show choir?"],
+	["Pretty Little Liars", "Which show has texts from “A”?"],
+	["Euphoria", "Which show has Zendaya and glitter makeup?"],
+	["Yellowstone", "Which show has Kevin Costner on a Montana ranch?"],
+	["The Last of Us", "Which show has a mushroom zombie outbreak?"],
+	["Wednesday", "Which show follows the Addams daughter to school?"],
+	["Severance", "In which show do workers split their office and home memories?"],
+	["Black Mirror", "Which show is full of technology nightmares?"],
+	["South Park", "Which show has Cartman and Kenny?"],
+	["Family Guy", "Which show has Stewie and Brian?"],
+	["Bob’s Burgers", "Which cartoon has Tina, Gene and Louise?"],
+	["Rick and Morty", "Which cartoon has a drunk scientist and his grandson?"],
+	["The Fresh Prince of Bel-Air", "Which show has Carlton and his dance?"],
+	["Full House", "Which show has the Tanners and Uncle Jesse?"],
+	["Curb Your Enthusiasm", "In which show does Larry David play himself?"],
+	["Veep", "In which show is Julia Louis-Dreyfus vice president?"],
+	["Dexter", "Which show is about a killer who hunts killers?"],
+	["The Wire", "Which show follows police and drug dealers in Baltimore?"],
+	["Baywatch", "Which show had slow-motion running in red swimsuits?"],
+	["Tiger King", "Which 2020 hit had Joe Exotic and a missing husband?"],
+	["Nipplegate", "What did people call Janet Jackson’s Super Bowl incident?"],
+	["Balloon Boy", "Who was supposedly floating over Colorado but was in the attic?"],
+	["Naked and Afraid", "Which show drops strangers in the jungle with no clothes?"],
+	["I Didn’t Know I Was Pregnant", "Which show is all surprise babies in toilets?"],
+	["La La Land", "Which movie won Best Picture for about two minutes?"]]},
+{id:"wmass",name:"Western Mass",c:'#4a5d23',cards:[
+	["Springfield", "What is the biggest city in Western Mass?"],
+	["Northampton", "Which artsy city is nicknamed “NoHo”?"],
+	["Pittsfield", "What is the largest city in Berkshire County?"],
+	["Stockbridge", "Which town’s Main Street did Norman Rockwell paint at Christmas?"],
+	["Lenox", "Which Berkshires town is packed with Gilded Age mansions?"],
+	["Great Barrington", "Which southern Berkshires town do New Yorkers flock to?"],
+	["Turners Falls", "Which village has a big dam and a fish ladder in Montague?"],
+	["Sunderland", "Which town has a giant, centuries-old buttonball tree?"],
+	["Ludlow", "Which town is known for its Portuguese community and soccer?"],
+	["Westfield", "Which city was nicknamed “Whip City”?"],
+	["Dr. Seuss Museum", "Where can you hug a life-size Cat in the Hat?"],
+	["Mulberry Street", "Which real Springfield address is in a Dr. Seuss title?"],
+	["Basketball Hall of Fame", "Which Springfield museum is shaped like a giant ball?"],
+	["MGM", "Which casino company opened in downtown Springfield in 2018?"],
+	["Springfield Thunderbirds", "What is the local minor league hockey team called?"],
+	["Duryea", "Which Springfield brothers built an early gas-powered car?"],
+	["M1 Garand", "Which World War II rifle was developed at the Springfield Armory?"],
+	["Mount Tom", "Which Holyoke mountain used to have a ski area?"],
+	["Jiminy Peak", "Which ski resort is in Hancock?"],
+	["Berkshire East", "Which ski mountain is in Charlemont?"],
+	["Zoar", "Which Charlemont company is famous for rafting and zip lines?"],
+	["Deerfield River", "Which river do people tube down in Charlemont?"],
+	["Appalachian Trail", "Which long hiking route crosses the Berkshires?"],
+	["Bash Bish Falls", "What is the state’s highest single-drop waterfall?"],
+	["Bousquet", "Which Pittsfield ski area has been open since the 1930s?"],
+	["Magic Wings", "At which Deerfield attraction do butterflies land on you?"],
+	["Atkins Farms", "Which Amherst market is famous for cider doughnuts?"],
+	["Antonio’s", "Where do UMass students get wild pizza slices at 2 a.m.?"],
+	["Campus food", "What is UMass Amherst always ranked number one for?"],
+	["W.E.B. Du Bois Library", "What is the 28-story tower at UMass Amherst?"],
+	["Julius Erving", "Which future “Dr. J” played basketball at UMass?"],
+	["John Calipari", "Which coach took UMass to the 1996 Final Four?"],
+	["Pixies", "Which “Where Is My Mind?” band formed in Amherst?"],
+	["Dinosaur Jr.", "Which loud rock band from Amherst is named after an extinct reptile?"],
+	["Iron Horse", "Which Northampton music hall reopened in 2024?"],
+	["Herrell’s", "Which Northampton ice cream shop pioneered mix-ins?"],
+	["Hungry Ghost", "Which Northampton bakery has wood-fired bread and a spooky name?"],
+	["Tree House Brewing", "Which cult brewery opened a spot in South Deerfield?"],
+	["Ventfort Hall", "Which Lenox mansion was used in “The Cider House Rules”?"],
+	["Naumkeag", "Which Stockbridge estate has famous blue steps?"],
+	["Clark Art Institute", "Which Williamstown museum has lots of Renoirs?"],
+	["Jonathan Edwards", "Which fiery Northampton preacher gave “Sinners in the Hands of an Angry God”?"],
+	["Strawberries", "What red fruit do locals pick themselves in June?"],
+	["Mechanical horse", "What did Northampton’s Calvin Coolidge ride in the White House?"],
+	["Raccoon", "Which animal did the Coolidges keep as a White House pet?"],
+	["Rattlesnakes", "What did the state plan to put on a Quabbin island?"],
+	["The Bloody Pit", "What was the nickname of the deadly Hoosac Tunnel?"],
+	["Four towns", "What is under the Quabbin Reservoir?"],
+	["Blarney Blowout", "Which UMass party ended in tear gas in 2014?"],
+	["Dumping garbage", "What was Arlo Guthrie arrested for in Stockbridge?"]]},
+{id:"nc",name:"North Carolina",c:'#0b5e8a',cards:[
+	["Greensboro", "Which city started the 1960 lunch counter sit-ins?"],
+	["Chapel Hill", "Which college town has Franklin Street?"],
+	["Boone", "Which mountain town is named after a frontiersman?"],
+	["Fayetteville", "Which city is next to a giant Army base?"],
+	["Ocracoke", "Which Outer Banks island can you only reach by boat or plane?"],
+	["Cape Lookout", "Which lighthouse has a diamond pattern?"],
+	["Bald Head Island", "Which car-free island has “Old Baldy” lighthouse?"],
+	["Wrightsville Beach", "Which beach is right next to Wilmington?"],
+	["Lake Norman", "Which big lake north of Charlotte is full of NASCAR drivers’ homes?"],
+	["Chimney Rock", "Which rock tower overlooks Lake Lure?"],
+	["Grandfather Mountain", "Which mountain has a mile-high swinging bridge?"],
+	["Linville Gorge", "What is called the Grand Canyon of the state?"],
+	["Sliding Rock", "Where do people ride a natural water slide near Brevard?"],
+	["Whitewater Falls", "Which waterfall is one of the tallest in the East?"],
+	["Nantahala", "Which river is famous for cold whitewater rafting?"],
+	["Cherokee", "Which Native nation has its Eastern Band here?"],
+	["Cataloochee", "In which Smokies valley can you watch wild elk?"],
+	["Duke Energy", "Which Charlotte power company shares a name with a college?"],
+	["Bank of America", "Which huge bank is headquartered in Charlotte?"],
+	["Epic Games", "Which “Fortnite” maker is based in Cary?"],
+	["Burt’s Bees", "Which lip balm brand is based in Durham?"],
+	["Food Lion", "Which grocery chain started in Salisbury?"],
+	["Cook Out", "Which burger chain has dozens of milkshake flavors?"],
+	["Biscuitville", "Which breakfast chain is named after its main item?"],
+	["Mt. Olive", "Which pickle brand is named after its hometown?"],
+	["Goody’s", "Which headache powder came from Winston-Salem?"],
+	["Vicks VapoRub", "Which chest rub was invented in Greensboro?"],
+	["Livermush", "What breakfast loaf does Shelby throw a festival for?"],
+	["Hushpuppies", "What fried cornmeal balls come with barbecue?"],
+	["Cam Newton", "Which quarterback was the Panthers’ “Superman”?"],
+	["Steph Curry", "Which NBA star grew up in Charlotte and played at Davidson?"],
+	["Jim Valvano", "Which NC State coach ran around looking for someone to hug?"],
+	["Cameron Indoor Stadium", "Where do the “Crazies” camp out for tickets?"],
+	["Christian Laettner", "Which Duke player hit “The Shot” against Kentucky?"],
+	["Dale Earnhardt", "Which NASCAR legend was “The Intimidator”?"],
+	["Richard Petty", "Which NASCAR legend is “The King”?"],
+	["Bull Durham", "Which Kevin Costner baseball movie is set here?"],
+	["The Hunger Games", "Which movies filmed District 12 near Hildebran?"],
+	["Eastbound & Down", "Which Danny McBride show is about a washed-up pitcher?"],
+	["J. Cole", "Which rapper grew up in Fayetteville?"],
+	["Petey Pablo", "Who told everyone to spin their shirt “like a helicopter”?"],
+	["The Avett Brothers", "Which folk-rock siblings are from Concord?"],
+	["Ava Gardner", "Which Hollywood star has a museum in Smithfield?"],
+	["Thomas Wolfe", "Who wrote “Look Homeward, Angel” about Asheville?"],
+	["Edward Teach", "What was Blackbeard’s real name, or close to it?"],
+	["Cardinal", "What is the state bird?"],
+	["Old North State", "What is the official nickname here, besides Tar Heel?"],
+	["Can Opener Bridge", "What do people call the Durham overpass that peels trucks?"],
+	["Nuclear bombs", "What did the Air Force accidentally drop near Goldsboro in 1961?"],
+	["Possum", "Which animal did Brasstown lower on New Year’s Eve?"],
+	["Chang and Eng", "Which conjoined twins settled here and had 21 kids?"],
+	["Krispy Kreme Challenge", "In which Raleigh race do you eat a dozen doughnuts halfway?"],
+	["Chest of drawers", "What giant furniture in High Point has socks hanging out?"]]},
+{id:"philly",name:"Philadelphia",c:'#3b2a7a',cards:[
+	["Rittenhouse Square", "Which fancy park is in Center City?"],
+	["South Street", "Which street is famous for punk shops and cheesesteaks?"],
+	["Passyunk", "Which avenue’s name do outsiders always mispronounce?"],
+	["Manayunk", "Which neighborhood has the steep “Wall” bike climb?"],
+	["Italian Market", "Where on 9th Street do you buy cheese and cannoli?"],
+	["Chinatown", "Which neighborhood has the Friendship Gate?"],
+	["Kelly Drive", "Which riverside road is named after Grace’s family?"],
+	["Fairmount Park", "Which huge green space lines both sides of the Schuylkill?"],
+	["Wissahickon", "Which wooded valley trail do hikers love?"],
+	["Broad Street", "Which street do fans climb poles on after big wins?"],
+	["Greased poles", "What does the city coat in hydraulic fluid to stop climbers?"],
+	["SEPTA", "What is the transit system called?"],
+	["Old City", "Which historic neighborhood has cobblestones and First Fridays?"],
+	["Penn’s Landing", "What is the Delaware waterfront area called?"],
+	["Ben Franklin Bridge", "Which blue bridge goes to Camden?"],
+	["The Franklin Institute", "Which science museum has a giant walk-through heart?"],
+	["Magic Gardens", "Which South Street attraction is covered in mosaic tile?"],
+	["Rodin Museum", "Where can you see “The Thinker” on the Parkway?"],
+	["Edgar Allan Poe", "Which spooky writer’s house is now a historic site here?"],
+	["Octavius Catto", "Which civil rights hero got a statue at City Hall in 2017?"],
+	["Lincoln Financial Field", "What is “the Linc” short for?"],
+	["Citizens Bank Park", "Where do the Phillies play?"],
+	["Nick Foles", "Which backup quarterback won Super Bowl MVP?"],
+	["Jalen Hurts", "Which Eagles quarterback does the “tush push”?"],
+	["Saquon Barkley", "Which Eagles running back jumped over a defender backward?"],
+	["Joel Embiid", "Which 76ers center told everyone to trust “The Process”?"],
+	["The Process", "What was the 76ers’ plan to lose on purpose called?"],
+	["Bryce Harper", "Which Phillies star wears a headband and hits huge homers?"],
+	["Kyle Schwarber", "Which Phillies slugger’s home runs are called bombs?"],
+	["Chase Utley", "Which Phillies second baseman did Mac write a love letter to?"],
+	["Bobby Clarke", "Which toothless Flyers captain won two Stanley Cups?"],
+	["Joe Frazier", "Which heavyweight champ trained here and beat Ali?"],
+	["Villanova", "Which nearby college won basketball titles in 2016 and 2018?"],
+	["Temple Owls", "Which college teams share a name with a nocturnal bird?"],
+	["Meek Mill", "Which rapper made “Dreams and Nightmares”?"],
+	["Questlove", "Which drummer with an afro pick leads The Roots?"],
+	["Jill Scott", "Which neo-soul singer and poet is from North Philly?"],
+	["Pink", "Which “So What” singer is from Doylestown?"],
+	["Tina Fey", "Which “Mean Girls” writer is from Upper Darby?"],
+	["Kevin Hart", "Which short comedian is from North Philly?"],
+	["Bradley Cooper", "Which “A Star Is Born” actor is a huge Eagles fan?"],
+	["Quinta Brunson", "Who created and stars in “Abbott Elementary”?"],
+	["M. Night Shyamalan", "Which twist-ending director films here?"],
+	["Creed", "Which boxing movies star Michael B. Jordan?"],
+	["National Treasure", "In which movie does Nicolas Cage find glasses in Independence Hall?"],
+	["Roast pork", "What sandwich do locals say beats the cheesesteak?"],
+	["Federal Donuts", "Which shop sells fried chicken and doughnuts?"],
+	["Yuengling", "Which Pennsylvania beer is just called “lager”?"],
+	["Citywide Special", "What is a cheap beer and a shot called?"],
+	["Peanut Chews", "What local candy is made by Goldenberg’s?"],
+	["Horse poop", "What did an Eagles fan eat to celebrate in 2018?"],
+	["hitchBOT", "Which friendly hitchhiking robot crossed Canada, then got beheaded here?"],
+	["Rotisserie chicken", "What did a local man eat 40 days in a row in 2022?"],
+	["Einstein’s brain", "Whose slices can you see at the Mütter Museum?"],
+	["Wing Bowl", "Which chicken-eating contest started at dawn with strippers?"],
+	["Toynbee tiles", "What mystery messages about Jupiter are stuck in the streets?"]]},
+{id:"nyc",name:"New York City",c:'#4a4a4a',cards:[
+	["Washington Square Park", "Which Village park has a big white arch?"],
+	["Bryant Park", "Which Midtown park has a winter village and ice rink?"],
+	["Prospect Park", "What is Brooklyn’s biggest park?"],
+	["Governors Island", "Which car-free island is a short ferry from downtown?"],
+	["Roosevelt Island", "Which island has a red aerial tram?"],
+	["Little Island", "Which park stands on concrete tulips in the river?"],
+	["The Vessel", "What is the giant honeycomb staircase at Hudson Yards called?"],
+	["Edge", "Which sky deck has a glass floor at Hudson Yards?"],
+	["Williamsburg", "Which Brooklyn neighborhood was hipster headquarters?"],
+	["Bushwick", "Which Brooklyn neighborhood is known for warehouse parties and murals?"],
+	["Park Slope", "Which Brooklyn neighborhood is full of strollers?"],
+	["Astoria", "Which Queens neighborhood is known for Greek food?"],
+	["Flushing", "Which Queens neighborhood has a huge Chinatown?"],
+	["Chinatown", "Where do you go for soup dumplings and Canal Street handbags?"],
+	["Little Italy", "Which neighborhood throws the San Gennaro feast?"],
+	["Nolita", "Which neighborhood is short for “North of Little Italy”?"],
+	["Murray Hill", "Where do new college grads in button-downs go to party?"],
+	["Meatpacking District", "Which nightlife neighborhood used to be full of butchers?"],
+	["Upper East Side", "Where do the “Gossip Girl” kids live?"],
+	["Washington Heights", "Which uptown neighborhood is the setting of a Lin-Manuel Miranda musical?"],
+	["Staten Island", "Which borough is home to the Wu-Tang Clan?"],
+	["Citi Bike", "What blue bikes do people rent from docks?"],
+	["Penn Station", "Which transit hub is under Madison Square Garden?"],
+	["The L train", "Which subway line runs across 14th Street to Brooklyn?"],
+	["Showtime", "What do subway dancers yell before they start?"],
+	["Brooklyn Museum", "Which big museum is next to the Botanic Garden?"],
+	["The Cloisters", "Which medieval museum is way up in Fort Tryon Park?"],
+	["9/11 Memorial", "Where are two giant waterfalls in the footprints of towers?"],
+	["Public Library", "Which building is guarded by lions Patience and Fortitude?"],
+	["Trinity Church", "Where is Alexander Hamilton buried?"],
+	["Radio City Music Hall", "Where do the Rockettes perform?"],
+	["Lincoln Center", "Where are the ballet and the Met Opera?"],
+	["Comedy Cellar", "Which underground Village club do stand-ups drop in on?"],
+	["Russ & Daughters", "Which Lower East Side shop is famous for lox?"],
+	["Peter Luger", "Which Brooklyn steakhouse is over a century old?"],
+	["Magnolia Bakery", "Which bakery is famous for banana pudding?"],
+	["Levain", "Which bakery sells giant gooey cookies?"],
+	["Halal cart", "Where do you get chicken over rice with white sauce?"],
+	["Chopped cheese", "Which bodega sandwich is ground beef on a hero?"],
+	["Bacon, egg and cheese", "What is the classic bodega breakfast?"],
+	["Shake Shack", "Which burger chain began in Madison Square Park?"],
+	["Serendipity 3", "Which café is famous for frozen hot chocolate?"],
+	["US Open", "Which tennis tournament happens in Queens?"],
+	["Liberty", "What is the WNBA team called?"],
+	["Rangers", "Which hockey team plays at the Garden?"],
+	["Derek Jeter", "Which Yankees captain wore number 2?"],
+	["Babe Ruth", "Which slugger was “The Bambino”?"],
+	["Spike Lee", "Which director sits courtside at Knicks games?"],
+	["Alicia Keys", "Who sings the chorus of “Empire State of Mind”?"],
+	["Duane Reade", "Which drugstore is on every other corner?"],
+	["Rats", "What are the city’s most famous underground residents?"],
+	["Tiger", "What big cat did a man keep in a Harlem apartment until 2003?"],
+	["Naked Cowboy", "Who plays guitar in Times Square in his underwear?"],
+	["Rat czar", "What job did the city create to fight rodents in 2023?"],
+	["Elephants", "What did P.T. Barnum march over the Brooklyn Bridge to test it?"],
+	["Going topless", "What can women legally do anywhere men can here?"],
+	["No Pants Subway Ride", "On which January day do commuters forget something?"],
+	["Flaco", "Which owl escaped the Central Park Zoo and became a star?"]]},
+{id:"kidtv",name:"After-school TV",c:'#a3245f',cards:[
+	["SpongeBob", "Who works the grill at the Krusty Krab?"],
+	["Squidward", "Who is SpongeBob’s grumpy clarinet-playing neighbor?"],
+	["Mr. Krabs", "Which cheap crab has a whale for a daughter?"],
+	["Recess", "Which show had T.J., Spinelli and the playground?"],
+	["Doug", "Which cartoon kid loved Patti Mayonnaise?"],
+	["Rocket Power", "Which cartoon had Otto, Reggie, Twister and Sam?"],
+	["The Wild Thornberrys", "In which cartoon could Eliza talk to animals?"],
+	["CatDog", "Which cartoon had two heads and no rear end?"],
+	["Invader Zim", "Which tiny green alien tried to take over Earth?"],
+	["Rocko’s Modern Life", "Which cartoon starred a wallaby?"],
+	["Teen Titans", "Which cartoon had Robin, Raven and Beast Boy?"],
+	["Codename: Kids Next Door", "In which cartoon did Numbuh 1 fight adults?"],
+	["Dexter’s Laboratory", "Which boy genius was tormented by Dee Dee?"],
+	["Johnny Bravo", "Which blond cartoon muscleman struck out with women?"],
+	["Samurai Jack", "Who was flung into the future by Aku?"],
+	["Totally Spies!", "Which cartoon had Sam, Clover and Alex?"],
+	["Yu-Gi-Oh!", "Which show was about dueling with cards?"],
+	["Sailor Moon", "Which schoolgirl fights evil by moonlight?"],
+	["Dragon Ball Z", "Which show has Goku going Super Saiyan?"],
+	["Pikachu", "Which electric mouse hates being in a ball?"],
+	["Team Rocket", "Which villains are always “blasting off again”?"],
+	["Naruto", "Which ninja wears orange and loves ramen?"],
+	["The Proud Family", "Which cartoon had Penny and Suga Mama?"],
+	["Sonny with a Chance", "Which show put Demi Lovato on a sketch show?"],
+	["Good Luck Charlie", "In which show did Bridgit Mendler make videos for a baby?"],
+	["Boy Meets World", "Which show had Cory, Topanga and Mr. Feeny?"],
+	["Sister, Sister", "Which show had twins Tia and Tamera?"],
+	["Kenan & Kel", "Which show had a guy obsessed with orange soda?"],
+	["Are You Afraid of the Dark?", "Which show had the Midnight Society?"],
+	["Legends of the Hidden Temple", "Which game show had Olmec and Silver Snakes?"],
+	["Double Dare", "Which messy game show had a giant nose to pick?"],
+	["Zenon", "Which Disney girl of the 21st century lived on a space station?"],
+	["Cadet Kelly", "Which movie sent Hilary Duff to military school?"],
+	["Smart House", "In which Disney movie does a computer mom go crazy?"],
+	["Twitches", "In which Disney movie are Tia and Tamera witches?"],
+	["Johnny Tsunami", "Which surfer learned to snowboard in Vermont?"],
+	["Bill Nye", "Who was the Science Guy?"],
+	["Teletubbies", "Which show had Tinky Winky and a baby in the sun?"],
+	["Barney", "Which purple dinosaur loves you?"],
+	["Reading Rainbow", "Which show had LeVar Burton and books?"],
+	["Zoboomafoo", "Which lemur hung out with the Kratt brothers?"],
+	["Power Rangers", "Which teens in colored suits said “It’s morphin time”?"],
+	["Goosebumps", "Which spooky book series became a kids’ show?"],
+	["Lilo & Stitch", "Which movie says “Ohana means family”?"],
+	["ALF", "Which furry alien kept trying to eat the family cat?"],
+	["Aaahh!!! Real Monsters", "Which cartoon had a monster holding his own eyeballs?"],
+	["Cow and Chicken", "Which cartoon siblings had parents that were only legs?"],
+	["Wishbone", "Which Jack Russell terrier acted out classic books in costume?"],
+	["Ren & Stimpy", "Which gross cartoon had a chihuahua and a cat singing about a log?"],
+	["Salad Fingers", "Which creepy green web cartoon loved rusty spoons?"]]},
+{id:"web",name:"Internet famous",c:'#25507a',cards:[
+	["YouTube", "Which site’s first video was “Me at the zoo”?"],
+	["Google", "Which search engine became a verb?"],
+	["Ask Jeeves", "Which search engine had a butler?"],
+	["Napster", "Which music-sharing program did Metallica sue?"],
+	["Twitter", "Which site used to have a blue bird?"],
+	["Reddit", "Which site is full of upvotes and “AITA”?"],
+	["Discord", "Which chat app do gamers use?"],
+	["Twitch", "Where do people watch other people play games live?"],
+	["Musical.ly", "What was TikTok called before, for lip syncing?"],
+	["Tinder", "Which app invented swiping right?"],
+	["Hinge", "Which dating app is “designed to be deleted”?"],
+	["Wikipedia", "Which encyclopedia can anyone edit?"],
+	["MapQuest", "Where did you print out driving directions?"],
+	["Clippy", "Which paper clip offered to help with your letter?"],
+	["CAPTCHA", "What makes you click every traffic light?"],
+	["Nyan Cat", "Which Pop-Tart kitten flies on a rainbow?"],
+	["Double Rainbow", "What made a guy in Yosemite cry “What does it mean?”"],
+	["Chocolate Rain", "Which song did Tay Zonday sing in a very deep voice?"],
+	["David After Dentist", "Which drugged-up kid asked “Is this real life?”"],
+	["Evolution of Dance", "Which video had one man doing decades of moves?"],
+	["Numa Numa", "Which video had a guy lip-syncing a Romanian song at his desk?"],
+	["Friday", "Which Rebecca Black song is about the weekend?"],
+	["Hide yo kids", "What did Antoine Dodson tell everyone to do?"],
+	["Ain’t nobody got time for that", "What did Sweet Brown say about bronchitis?"],
+	["Overly Attached Girlfriend", "Which wide-eyed meme never lets you go?"],
+	["Success Kid", "Which meme baby has a fistful of sand?"],
+	["Distracted Boyfriend", "Which meme has a guy checking out another woman?"],
+	["Hide the Pain Harold", "Which meme is a smiling, suffering old man?"],
+	["Salt Bae", "Who sprinkles seasoning off his elbow?"],
+	["Cash me outside", "What did a teen dare the “Dr. Phil” audience to do?"],
+	["Kermit", "Which frog sips tea because it’s none of his business?"],
+	["Tide Pods", "What laundry item were teens eating in 2018?"],
+	["Fyre Festival", "Which luxury island party served sad cheese sandwiches?"],
+	["Hot Ones", "On which show do celebrities eat spicy wings?"],
+	["MrBeast", "Which YouTuber gives away piles of money?"],
+	["Fortnite", "In which game did everyone learn to floss?"],
+	["Corn Kid", "Which boy said “It has the juice”?"],
+	["Baby Yoda", "Which tiny green creature did the internet adopt in 2019?"],
+	["Bernie’s mittens", "What cozy inauguration outfit became a meme in 2021?"],
+	["OK boomer", "What did Gen Z say to shut down older people?"],
+	["Area 51", "Which base did millions promise to storm in 2019?"],
+	["Yanny or Laurel", "Which audio clip split the internet in 2018?"],
+	["Slender Man", "Which tall, faceless figure started as a forum post?"],
+	["Dabbing", "Which move looks like sneezing into your elbow?"],
+	["Bottle flip", "What did kids do with half-full water in 2016?"],
+	["Fidget spinner", "Which toy did every kid twirl in 2017?"],
+	["Skibidi Toilet", "Which web series has heads popping out of a bathroom fixture?"],
+	["Sea shanties", "Which sailor songs took over TikTok in 2021?"],
+	["Boaty McBoatface", "What did the internet vote to name a British research ship?"],
+	["Potato salad", "What did a man raise $55,000 on Kickstarter to make?"],
+	["Bathwater", "What did Belle Delphine sell to her fans?"],
+	["Farts in a jar", "What did a reality star sell until it put her in the hospital?"],
+	["Holy grilled cheese", "Which snack with Virgin Mary’s face sold on eBay for $28,000?"],
+	["Gorilla Glue", "What did a woman use when she ran out of hair spray?"],
+	["Cinnamon challenge", "Which dare made people cough up brown clouds?"]]},
+{id:"anthem",name:"Party anthems",c:'#5b1a8b',cards:[
+	["Before He Cheats", "In which Carrie Underwood song does she wreck a truck?"],
+	["Since U Been Gone", "Which Kelly Clarkson song is about breathing for the first time?"],
+	["Complicated", "Which Avril Lavigne song asks why you have to go and make things so...?"],
+	["The Middle", "Which Jimmy Eat World song says everything will be all right?"],
+	["Ocean Avenue", "Which Yellowcard song has a violin?"],
+	["Misery Business", "Which Paramore song has Hayley Williams waiting eight months?"],
+	["I Write Sins Not Tragedies", "Which Panic! at the Disco song closes the door at a wedding?"],
+	["Semi-Charmed Life", "Which Third Eye Blind song goes “doo doo doo”?"],
+	["Bye Bye Bye", "Which *NSYNC song has the puppet hands?"],
+	["Larger Than Life", "Which Backstreet Boys song is set on a spaceship?"],
+	["Genie in a Bottle", "Which Christina Aguilera song needs to be rubbed the right way?"],
+	["Oops!... I Did It Again", "In which song does Britney wear a red catsuit?"],
+	["Independent Women", "Which Destiny’s Child song is from “Charlie’s Angels”?"],
+	["Bootylicious", "Which Destiny’s Child song says you aren’t ready for this jelly?"],
+	["Single Ladies", "Which Beyoncé song says to put a ring on it?"],
+	["Love on Top", "Which Beyoncé song keeps changing key?"],
+	["Umbrella", "Which Rihanna song goes “ella, ella, eh, eh”?"],
+	["Work", "Which Rihanna song repeats one word with Drake?"],
+	["Empire State of Mind", "Which Jay-Z song has a concrete jungle?"],
+	["Country Grammar", "Which Nelly song goes “down, down, baby”?"],
+	["Ride Wit Me", "In which Nelly song does everyone yell “Hey! Must be the money!”?"],
+	["Drop It Like It’s Hot", "Which Snoop Dogg song has tongue clicks?"],
+	["Lean Back", "Which Fat Joe and Terror Squad song is about not dancing?"],
+	["Candy Shop", "Which 50 Cent song has a lollipop?"],
+	["Ms. Jackson", "Which OutKast song apologizes “a trillion times”?"],
+	["Lip Gloss", "Which Lil Mama song is poppin’?"],
+	["This Is Why I’m Hot", "Which Mims song is about why he’s attractive?"],
+	["Crank That", "In which song does Soulja Boy tell ’em?"],
+	["Cyclone", "Which Baby Bash song has her moving like a storm?"],
+	["Temperature", "Which Sean Paul song has the right one to shelter you from the storm?"],
+	["Gasolina", "Which Daddy Yankee song is about fuel?"],
+	["Despacito", "Which Luis Fonsi song means “slowly”?"],
+	["Danza Kuduro", "Which Don Omar song is in every boat party?"],
+	["Mr. Saxobeat", "Which Alexandra Stan song has that horn hook?"],
+	["Levels", "Which Avicii song samples Etta James?"],
+	["Wake Me Up", "Which Avicii song says when it’s all over?"],
+	["Titanium", "Which Sia and David Guetta song is bulletproof?"],
+	["Animals", "Which Martin Garrix song has the wood-block drop?"],
+	["Turn Down for What", "Which DJ Snake and Lil Jon song is basically one question?"],
+	["Closer", "Which Chainsmokers song mentions a mattress from Boulder?"],
+	["Shut Up and Dance", "Which Walk the Moon song says “This woman is my destiny”?"],
+	["Pompeii", "Which Bastille song goes “eh-oh, eh-oh”?"],
+	["Ho Hey", "Which Lumineers song is just two shouts?"],
+	["Good 4 U", "Which Olivia Rodrigo song is an angry “congrats”?"],
+	["Espresso", "Which Sabrina Carpenter song is that me?"],
+	["Not Like Us", "Which Kendrick Lamar song ended the Drake feud?"],
+	["Livin’ on a Prayer", "Which Bon Jovi song has Tommy and Gina?"],
+	["I Wanna Dance with Somebody", "Which Whitney Houston song fills every wedding floor?"],
+	["September", "Which Earth, Wind & Fire song asks about the 21st night?"],
+	["Dancing Queen", "Which ABBA song is about being seventeen?"],
+	["Come On Eileen", "Which Dexys song speeds up at the end?"],
+	["Electric Slide", "Which wedding line dance is “boogie woogie woogie”?"],
+	["My Humps", "Which Black Eyed Peas song is about lovely lady lumps?"],
+	["Thong Song", "Which Sisqó song is about underwear, with violins?"],
+	["WAP", "Which Cardi B and Megan song needs a mop?"],
+	["Crazy Frog", "Which ringtone animal hit number one in Britain?"],
+	["What Does the Fox Say?", "Which Norwegian song goes “ring-ding-ding-ding”?"],
+	["I’m on a Boat", "Which Lonely Island song has T-Pain and flippie-floppies?"],
+	["Barbie Girl", "Which Aqua song got its label sued by Mattel?"]]},
+{id:"dishes",name:"What’s in it?",c:'#7a3b12',cards:[
+	["Chicken parm", "What is breaded cutlet, red sauce and melted mozzarella?"],
+	["Fettuccine Alfredo", "Which pasta is butter, cream and parmesan?"],
+	["Cacio e pepe", "Which pasta is just pecorino and black pepper?"],
+	["Bolognese", "Which sauce is ground meat, tomato, wine and milk?"],
+	["Puttanesca", "Which pasta has olives, capers, anchovies and tomato?"],
+	["Amatriciana", "Which Roman pasta has guanciale, tomato and pecorino?"],
+	["Aglio e olio", "Which pasta is just garlic, oil and chili flakes?"],
+	["Vodka sauce", "What is tomato, cream and a splash of liquor?"],
+	["Minestrone", "Which Italian soup has beans, vegetables and small pasta?"],
+	["Eggs Benedict", "What is an English muffin, Canadian bacon, poached egg and hollandaise?"],
+	["Shakshuka", "What is eggs poached in spicy tomato sauce?"],
+	["Quiche Lorraine", "Which pie is eggs, cream and bacon?"],
+	["French toast", "What is stale bread soaked in egg and milk, then fried?"],
+	["Coq au vin", "Which French stew is chicken, mushrooms and wine?"],
+	["Bouillabaisse", "Which Marseille soup is fish, fennel and saffron?"],
+	["Niçoise salad", "Which salad has tuna, green beans, egg and olives?"],
+	["Caesar salad", "Which dish is romaine, croutons, parmesan and anchovy dressing?"],
+	["Coleslaw", "What is shredded cabbage and mayo?"],
+	["Pico de gallo", "What is raw tomato, onion, cilantro and lime?"],
+	["Chiles rellenos", "What are poblanos stuffed with cheese and fried?"],
+	["Huevos rancheros", "What is fried eggs, tortillas and salsa?"],
+	["Enchiladas", "What are rolled tortillas baked in chili sauce?"],
+	["Elote", "What is corn with mayo, cotija, chili and lime?"],
+	["Chili", "What is ground beef, beans, tomato and cumin?"],
+	["Sloppy joe", "Which sandwich is loose ground beef in sweet tomato sauce?"],
+	["Monte Cristo", "Which sandwich is ham and cheese, battered and fried?"],
+	["Lobster roll", "What is New England shellfish in a buttered bun?"],
+	["Patty melt", "What is a burger with onions and Swiss on grilled rye?"],
+	["Chicken and waffles", "Which dish has fried bird, breakfast batter and syrup?"],
+	["Green bean casserole", "Which Thanksgiving side has mushroom soup and fried onions?"],
+	["Pecan pie", "Which dessert has corn syrup and a Southern nut?"],
+	["Deviled eggs", "What is yolk, mayo and mustard with paprika?"],
+	["Spanakopita", "Which Greek pie is spinach and feta in phyllo?"],
+	["Baba ghanoush", "Which dip is smoky eggplant and tahini?"],
+	["Butter chicken", "Which Indian dish is tandoori meat in tomato, cream and butter?"],
+	["Palak paneer", "Which Indian dish is spinach and cubes of cheese?"],
+	["Tom yum", "Which Thai soup has lemongrass, lime, chili and shrimp?"],
+	["Green curry", "Which Thai dish has coconut milk, basil and lots of chilies?"],
+	["Peking duck", "Which Chinese dish is crispy skin, pancakes and hoisin?"],
+	["Mapo tofu", "Which Sichuan dish is bean curd, pork and numbing peppercorns?"],
+	["Okonomiyaki", "What savory Japanese pancake has cabbage and bonito flakes?"],
+	["California roll", "Which sushi is imitation crab, avocado and cucumber?"],
+	["Poke", "Which Hawaiian bowl is raw tuna, soy and sesame?"],
+	["Banana split", "Which dessert is ice cream, fruit, hot fudge and a cherry?"],
+	["Tres leches", "Which cake is soaked in three kinds of milk?"],
+	["Panna cotta", "Which Italian dessert is cream set with gelatin?"],
+	["Affogato", "What is espresso poured over gelato?"],
+	["Crêpes Suzette", "Which flaming dessert has orange and Grand Marnier?"],
+	["Turducken", "What is a chicken in a duck in a bigger bird?"],
+	["Stargazy pie", "Which British dish has fish heads poking out of the crust?"],
+	["Spotted dick", "Which rudely named British pudding has raisins?"],
+	["Scrapple", "Which Pennsylvania breakfast loaf is pork leftovers and cornmeal?"],
+	["Head cheese", "Which cold cut is really meat from a pig’s skull in jelly?"],
+	["Toad in the hole", "Which British dish is sausages in batter?"],
+	["Chitlins", "Which Southern dish is pig intestines?"]]},
+{id:"reality",name:"Reality TV deals & drama",c:'#7c2d6b',cards:[
+	["The Voice", "On which show do judges spin around in red chairs?"],
+	["The Masked Singer", "On which show do celebrities perform in giant costumes?"],
+	["Dancing with the Stars", "On which show do celebrities win a mirrorball?"],
+	["America’s Got Talent", "Which contest has a Golden Buzzer?"],
+	["Simon Cowell", "Which mean judge wears tight T-shirts?"],
+	["William Hung", "Which “American Idol” reject sang “She Bangs”?"],
+	["Big Brother", "On which show are houseguests filmed 24/7?"],
+	["America’s Next Top Model", "Which show had Tyra yell “We were all rooting for you!”"],
+	["Smize", "What did Tyra call smiling with your eyes?"],
+	["Extreme Makeover: Home Edition", "On which show did they yell “Move that bus!”"],
+	["Ty Pennington", "Which shaggy-haired carpenter had a megaphone?"],
+	["Trading Spaces", "On which show did neighbors redecorate each other’s homes?"],
+	["Pimp My Ride", "On which show did Xzibit put fish tanks in cars?"],
+	["MTV Cribs", "On which show did stars show you their fridge?"],
+	["Punk’d", "On which show did Ashton Kutcher prank celebrities?"],
+	["Jackass", "On which show did Johnny Knoxville get hurt on purpose?"],
+	["The Simple Life", "Which show sent Paris Hilton and Nicole Richie to a farm?"],
+	["Jessica Simpson", "Who asked if Chicken of the Sea was chicken?"],
+	["Flavor Flav", "Which dating show star wore a giant clock?"],
+	["Hoarders", "Which show digs people out of their own junk?"],
+	["Undercover Boss", "On which show do CEOs wear bad wigs?"],
+	["Mike Rowe", "Who hosted “Dirty Jobs”?"],
+	["MythBusters", "On which show did two guys blow things up for science?"],
+	["Cash Cab", "Which game show happened in a taxi?"],
+	["Duck Dynasty", "Which show had bearded brothers selling hunting calls?"],
+	["Dog", "Which bounty hunter had a blond mullet and a wife named Beth?"],
+	["Cake Boss", "Which show followed Buddy at Carlo’s Bakery?"],
+	["Iron Chef", "On which show did cooks battle in Kitchen Stadium?"],
+	["Ina Garten", "Who is the Barefoot Contessa?"],
+	["Say Yes to the Dress", "Which show is set at Kleinfeld Bridal?"],
+	["What Not to Wear", "On which show did Stacy and Clinton trash your closet?"],
+	["Honey Boo Boo", "Which pageant kid drank “go-go juice”?"],
+	["Dance Moms", "On which show did Abby Lee Miller make a pyramid?"],
+	["Catfish", "Which show exposes fake online relationships?"],
+	["The Hills", "On which show did Lauren Conrad intern at “Teen Vogue”?"],
+	["Married at First Sight", "On which show do strangers meet at the altar?"],
+	["The Ultimatum", "On which show do couples swap partners before getting engaged?"],
+	["Flip or Flop", "Which show had Tarek and Christina?"],
+	["Fear Factor", "On which show did Joe Rogan make people eat bugs?"],
+	["Marie Kondo", "Who asks if your stuff sparks joy?"],
+	["Deal or No Deal", "Which show had 26 briefcases?"],
+	["Steve Harvey", "Who hosts “Family Feud” and looks shocked a lot?"],
+	["The Price Is Right", "On which show do you “Come on down!”?"],
+	["Who Wants to Be a Millionaire", "On which show could you phone a friend?"],
+	["Regis Philbin", "Who asked “Is that your final answer?”"],
+	["Judge Judy", "Which courtroom star has a lace collar and no patience?"],
+	["Nathan Fielder", "Who pitched Dumb Starbucks and rehearsed real life?"],
+	["Prosthetic leg", "What did Aviva slam on a table on “Real Housewives of New York”?"],
+	["Mayonnaise", "What did Big Ed put in his hair on “90 Day Fiancé”?"],
+	["My Strange Addiction", "Which show had people eating couch cushions?"],
+	["The Swan", "Which show gave women plastic surgery, then a beauty pageant?"],
+	["Kid Nation", "Which show left 40 children to run a ghost town?"],
+	["MILF Manor", "On which show did moms date each other’s sons?"],
+	["Sister Wives", "Which show follows Kody Brown’s very crowded marriage?"]]},
+{id:"fashion",name:"Fashion brands",c:'#2b2b52',cards:[
+	["Reebok", "Which brand made the Pump sneaker?"],
+	["Air Jordan", "Which sneakers have a “Jumpman” logo?"],
+	["Hoka", "Which running shoes look like marshmallows?"],
+	["Allbirds", "Which wool sneakers did every tech worker wear?"],
+	["Sperry", "Which boat shoes did frat guys wear?"],
+	["Steve Madden", "Who made the chunky platform slides of the ’90s?"],
+	["Yeezy", "Which sneakers did Adidas drop in 2022?"],
+	["Skims", "Which shapewear brand did Kim Kardashian start?"],
+	["Fenty", "Which beauty brand did Rihanna start with 40 foundation shades?"],
+	["Victoria’s Secret", "Which lingerie brand had Angels with wings?"],
+	["Marc Jacobs", "Who makes “The Tote Bag” that says so on the front?"],
+	["Michael Kors", "Which “Project Runway” judge puts MK on handbags?"],
+	["Tory Burch", "Which brand’s ballet flats have a round double-T?"],
+	["Longchamp", "Which French brand makes the folding nylon tote?"],
+	["Saint Laurent", "Which brand has overlapping YSL letters?"],
+	["Givenchy", "Who made Audrey Hepburn’s little black dress?"],
+	["Valentino", "Which Italian designer has his own shade of red?"],
+	["Dolce & Gabbana", "Which Italian duo is known for leopard print and Sicily?"],
+	["Giorgio Armani", "Which Italian designer made Richard Gere’s suits in “American Gigolo”?"],
+	["Moncler", "Which shiny puffer jackets do rich skiers wear?"],
+	["Bottega Veneta", "Which brand is known for woven leather?"],
+	["Vivienne Westwood", "Which British punk designer has an orb logo?"],
+	["Alexander McQueen", "Which British designer made skull scarves and armadillo shoes?"],
+	["Stella McCartney", "Which vegan designer has a Beatle for a dad?"],
+	["Miu Miu", "Which brand is Prada’s little sister?"],
+	["Goyard", "Which luxury tote has a tiny chevron print?"],
+	["Comme des Garçons", "Which Japanese brand has a heart with eyes?"],
+	["Stüssy", "Which surf brand has a scribbled signature logo?"],
+	["Champion", "Which sweatshirt brand has a C on the sleeve?"],
+	["Under Armour", "Which sports brand has Steph Curry?"],
+	["Gap", "Which store’s logo hoodie did everyone own?"],
+	["Old Navy", "Where did you get a flag T-shirt every July?"],
+	["Banana Republic", "Which khaki store started with a safari theme?"],
+	["J.Crew", "Which preppy catalog did Jenna Lyons run?"],
+	["American Eagle", "Which store makes Aerie?"],
+	["Forever 21", "Where did you get a $12 going-out top?"],
+	["Hot Topic", "Where did mall goths get band T-shirts?"],
+	["Urban Outfitters", "Where do you buy a record player and ripped jeans?"],
+	["Anthropologie", "Where do you buy a $58 candle and a floral dress?"],
+	["Brandy Melville", "Which store sells mostly one tiny size?"],
+	["Shein", "Which Chinese app sells $6 dresses?"],
+	["Warby Parker", "Which brand mails you five frames to try on?"],
+	["Oakley", "Which wraparound sunglasses are for dads and baseball?"],
+	["Omega", "Which watch did astronauts wear on the Moon?"],
+	["Casio", "Who makes the G-Shock?"],
+	["Pandora", "Which jewelry brand sells charm bracelets?"],
+	["Vera Bradley", "Who makes quilted paisley duffel bags?"],
+	["L.L.Bean", "Which Maine brand makes duck boots?"],
+	["Brooks Brothers", "Which suit maker has dressed most US presidents?"],
+	["Savile Row", "Which London street is famous for tailored suits?"],
+	["Trash bag", "What did Balenciaga’s $1,790 purse look like?"],
+	["Human blood", "What was in the soles of Lil Nas X’s Satan Shoes?"],
+	["Big Red Boots", "Which cartoon footwear did MSCHF make everyone wear in 2023?"],
+	["Fake mud", "What was smeared on $425 jeans at Nordstrom?"],
+	["Toe shoes", "What footwear does your weirdest coworker run in?"],
+	["Codpiece", "What pouch did Henry VIII wear to show off down there?"],
+	["Burning it", "What did Burberry do with $37 million of unsold stuff?"]]}];
+// Mix it up leaves out decks with a rule (their own kind of round) and decks marked mix:false.
+// Retired decks and older question sets are in archive/.
+const MIX=DECKS.slice(1).filter(d=>!d.rule&&d.mix!==false);
+DECKS[0].cards=MIX.flatMap(d=>d.cards);
+
+const $=i=>document.getElementById(i);
+// hosted: running as its own web app, not as a Claude artifact.
+const hosted=!self.claude;
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem('sp-'+k))??d}catch{return d}};
+const save=(k,v)=>{try{localStorage.setItem('sp-'+k,JSON.stringify(v))}catch{}};
+let secs=load('secs',60),deck=DECKS[0],pile=[],log=[],card,phase='home',end=0,timer,lastTick,ac,lock;
+let perms=null,mState=null,tiltOn=false,lastEvt=0,z=0,ux=0,armed=false,rot=90;
+
+$('decks').innerHTML=DECKS.map((d,i)=>`<button class="deck" id="deck-${d.id}" data-i="${i}" style="--c:${d.c}"><b>${d.name.replace('&','&amp;')}</b><span>${d.note||d.cards.length+' cards'}</span></button>`).join('');
+$('times').insertAdjacentHTML('beforeend',[60,90,120].map(s=>`<button class="pill" id="t${s}" data-s="${s}" aria-label="${s} seconds">${s}s</button>`).join(''));
+const drawTimes=()=>document.querySelectorAll('[data-s]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.s===secs));
+$('times').onclick=e=>{const s=e.target.dataset.s;if(s){secs=+s;save('secs',secs);drawTimes()}};drawTimes();
+const show=p=>{for(const i of['home','game','done'])$(i).hidden=i!==p;scrollTo(0,0)};
+
+// ---- sound
+const beep=(f,d=.12,w=0)=>{try{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+w;o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d)}catch{}};
+
+// End of round, by number correct: 0-2 wet fart, 3-4 trumpet fanfare, 5+ firecrackers. Made in code, no sound files.
+// Browsers that can vibrate (not iPhones) do that too.
+const SOUNDS={
+  fart:[2.3,(d,R)=>{
+    let next=0,ph=0,amp=0,lp=0,f=95;
+    for(let i=0;i<d.length;i++){const t=i/R;
+      if(t>=next){f=(t<1.5?105-30*t+18*Math.sin(t*9):60+25*Math.sin(t*21))*(.8+Math.random()*.4);next=t+1/f;ph=0;amp=Math.random()<(t>1.2?.3:.07)?.15:.7+Math.random()*.3}
+      const e=Math.exp(-ph*95);lp+=.25*((Math.random()*2-1)-lp);
+      d[i]=amp*e*(Math.sin(6.283*(330+70*Math.sin(t*5))*ph)+.6*Math.sin(6.283*760*ph)+1.3*lp)*Math.min(1,t*40)*Math.min(1,(2.3-t)*8);ph+=1/R}
+    for(let k=0;k<26;k++){const s=(.3+Math.random()*1.85)*R|0,n=.035*R|0,f0=300+Math.random()*500;let p=0;
+      for(let i=0;i<n&&s+i<d.length;i++){p+=6.283*f0*(1+1.6*i/n)/R;d[s+i]+=.55*Math.sin(p)*Math.sin(3.1416*i/n)}}}],
+  trumpet:[2.6,(d,R)=>{
+    for(const[s,l,f]of[[0,.13,523.25],[.17,.13,523.25],[.34,.13,523.25],[.51,.38,698.46],[.93,.2,523.25],[1.17,1.35,698.46]]){
+      let p=0;for(let i=0;i<l*R;i++){const t=i/R,a=Math.min(1,t/.025)*Math.min(1,(l-t)/.05);
+        p+=6.283*f*(1+(t>.3?.006*Math.sin(34*t):0)-.03*Math.exp(-t*60))/R;
+        let v=0;for(let h=1;h<=10;h++)v+=Math.sin(p*h)*Math.exp(-Math.abs(h-2.5)*(.5-.2*a));
+        d[(s*R|0)+i]+=v*a}}}],
+  crackers:[4.5,(d,R)=>{
+    // Each bang: a hard click, a burst of noise and a low thump. A dense string, then five big ones.
+    const bang=(at,g,k)=>{const o=at*R|0,n=Math.min(d.length-o,R*7/k|0);let lp=0,p=0;
+      for(let i=0;i<n;i++){const t=i/R,w=Math.random()*2-1;lp+=.45*(w-lp);p+=6.283*(170+500*Math.exp(-t*60))/R;
+        d[o+i]+=g*((w*.7+lp*1.4)*Math.exp(-t*k)+.8*Math.sin(p)*Math.exp(-t*k*.8))*Math.min(1,.3+i/8)}};
+    for(let t=0;t<3.3;t+=.018+Math.random()*.06)bang(t,.45+Math.random()*.55,45+Math.random()*50);
+    for(const t of[0,.9,1.8,2.6,3.05,3.35,3.6])bang(t,1.5,t>3.5?7:14);
+    for(let i=0;i<d.length;i++)d[i]=Math.tanh(d[i]*1.6)*Math.min(1,(4.5-i/R)*4)}]};
+const made={};
+const sound=k=>{
+  if(made[k])return made[k];
+  const[len,make]=SOUNDS[k],b=ac.createBuffer(1,len*ac.sampleRate,ac.sampleRate),d=b.getChannelData(0);make(d,ac.sampleRate);
+  let m=0;for(const v of d)m=Math.max(m,Math.abs(v));for(let i=0;i<d.length;i++)d[i]=Math.tanh(d[i]/m*3); // squashed so it plays loud
+  return made[k]=b};
+const alarm=n=>{
+  try{navigator.vibrate?.([500,150,500,150,700])}catch{}
+  try{const o=ac.createBufferSource();o.buffer=sound(n<3?'fart':n<5?'trumpet':'crackers');o.connect(ac.destination);ac.resume?.();o.start()}catch{}};
+
+// ---- tilt: floor = correct, ceiling = pass
+const touch='DeviceOrientationEvent'in self&&matchMedia('(pointer:coarse)').matches;
+const FLIP='Flip the screen to the floor when you get it, to the ceiling to pass.',SWIPE='Swipe down when you get it, swipe up to pass.';
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const note=t=>$('tiltNote').textContent=t;
+let blocked=false,told=false,lastOri=0;
+const setTilt=on=>{tiltOn=on;$('tilt').setAttribute('aria-pressed',on);$('tilt').textContent=on?'Flip is on':'Turn on flip';note(on?FLIP:SWIPE)};
+const noTilt=()=>{setTilt(false);blocked=true;$('tilt').textContent='How to flip';note(SWIPE+(hosted?' Flipping needs motion access.':' Flipping the phone works in Safari, not in the Claude app.'))};
+// zz: screen toward ceiling = 1, floor = -1. xx: which long edge is up.
+const sense=(zz,xx)=>{
+  lastEvt=Date.now();z=zz;ux=xx;
+  if(!tiltOn)return;
+  if(phase==='ready'){
+    if(Math.abs(ux)>.6){const r=ux>0?90:-90;if(r!==rot){rot=r;layout()}if(Math.abs(z)<.4)countdown()}
+  }else if(phase==='play'){
+    if(Math.abs(z)<.38)armed=true;
+    else if(armed&&z<-.55){armed=false;answer(true)}
+    else if(armed&&z>.55){armed=false;answer(false)}
+  }};
+const onOri=e=>{if(e.beta==null||e.gamma==null)return;lastOri=Date.now();
+  const b=e.beta*Math.PI/180,g=e.gamma*Math.PI/180;sense(Math.cos(b)*Math.cos(g),-Math.cos(b)*Math.sin(g))};
+// Backup: gravity from the accelerometer. Apple reports it with the opposite sign.
+const sign=/iPhone|iPad|Macintosh/.test(navigator.userAgent)?-1:1;
+const onMove=e=>{const a=e.accelerationIncludingGravity;if(!a||a.z==null||Date.now()-lastOri<500)return;
+  const m=Math.hypot(a.x,a.y,a.z);if(m>6&&m<14)sense(sign*a.z/m,sign*a.x/m)};
+// Must run directly inside a tap: iOS only asks from a gesture.
+const nativeTilt=async()=>{
+  const asks=[self.DeviceMotionEvent,self.DeviceOrientationEvent].filter(E=>E?.requestPermission).map(E=>{try{return E.requestPermission()}catch(x){return Promise.reject(x)}});
+  if(asks.length&&!(await Promise.allSettled(asks)).some(r=>r.value==='granted'))return false;
+  addEventListener('deviceorientation',onOri);addEventListener('devicemotion',onMove);
+  for(let i=0;i<15;i++){if(Date.now()-lastEvt<1000)return true;await wait(100)}
+  return false};
+const ready=(async()=>{try{perms=await self.claude?.use?.('permissions')??null;if(perms)mState=await perms.state('motion')}catch{}})();
+// Returns 'on', 'blocked' (this view has no sensor) or 'again' (needs one more tap).
+const ensureTilt=async()=>{
+  if(tiltOn)return'on';if(blocked)return'blocked';
+  if(!perms||mState==='granted'){
+    if(await nativeTilt()){setTilt(true);return'on'}
+    if(!perms)await Promise.race([ready,wait(4000)]);
+    if(!perms||mState==='granted'||mState==='unavailable'){noTilt();return'blocked'}
+  }
+  if(mState==='unavailable'){noTilt();return'blocked'}
+  try{await perms.request(['motion']);mState=await perms.state('motion')}catch{}
+  if(mState==='granted'){note('Motion allowed. Now pick a deck.');return'again'}
+  noTilt();return'blocked'};
+const sheet=on=>{$('sheet').hidden=!on;if(on){told=true;$('copy').textContent='Copy link';$(hosted?'swipe':'copy').focus()}};
+$('tilt').onclick=async()=>{
+  if(tiltOn){save('flip',false);return setTilt(false)}
+  save('flip',true);if(await ensureTilt()==='blocked')sheet(true)};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('url').textContent);$('copy').textContent='Copied. Now open Safari'}catch{$('copy').textContent='Press and hold the link to copy it'}};
+if(!touch){$('tilt').parentElement.hidden=true;note('Swipe down or press ↓ when you get it. Swipe up or press ↑ to pass.')}
+else{note(load('flip',true)?FLIP:SWIPE);ready.then(()=>{if(mState==='unavailable')noTilt()})}
+
+// ---- web app: install, offline, and picking up new versions by itself
+if(hosted){
+  const standalone=navigator.standalone||matchMedia('(display-mode:standalone)').matches;
+  $('install').hidden=!touch||standalone;
+  $('sheetT').textContent='Flipping needs motion access';
+  $('sheet').querySelector('ol').innerHTML='<li>Close Stop press completely, then open it again.</li><li>Pick a deck.</li><li>Tap Allow when your phone asks about motion.</li>';
+  $('url').hidden=$('copy').hidden=true;
+  navigator.serviceWorker?.register('sw.js').catch(()=>{});
+  // Reloads only between rounds, and only once per new version.
+  const update=async()=>{
+    if(document.hidden||busy||!$('sheet').hidden||phase!=='home')return;
+    try{
+      const r=await fetch('./?t='+Date.now(),{cache:'no-store'}),h=await r.text();
+      if(!r.ok||!h.includes('id="decks"')||phase!=='home'||busy)return;
+      if([...document.querySelectorAll('body style,body script')].every(e=>h.includes(e.textContent)))return;
+      if(sessionStorage.getItem('sp-new')===h)return;
+      sessionStorage.setItem('sp-new',h);location.reload();
+    }catch{}};
+  document.addEventListener('visibilitychange',update);setInterval(update,20000);
+  $('back').addEventListener('click',()=>setTimeout(update));$('quit').addEventListener('click',()=>setTimeout(update));
+}
+
+// ---- stage: always shown sideways, even with rotation lock on
+const layout=()=>{
+  const w=innerWidth,h=innerHeight,p=h>w,s=$('stage').style;
+  s.width=(p?h:w)+'px';s.height=(p?w:h)+'px';s.transform=`translate(-50%,-50%) rotate(${p?rot:0}deg)`;fit()};
+const fit=()=>{const e=$('word'),m=$('mid');if($('game').hidden)return;
+  let f=Math.min(m.clientHeight*.62,120);
+  do{e.style.fontSize=f+'px';f-=3}while(f>20&&(m.scrollHeight>m.clientHeight||e.scrollWidth>m.clientWidth||e.offsetHeight>m.clientHeight*.78))};
+const say=(w,c='')=>{$('word').textContent=w;$('clue').textContent=c;fit()};
+addEventListener('resize',layout);document.fonts?.ready.then(fit);
+
+// ---- round
+const shuffle=a=>{for(let i=a.length;i>1;){const j=Math.random()*i--|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+// One deck's cards in play order: unseen first, then the ones seen longest ago.
+const order=cards=>{
+  const seen=new Map(load('seen',[]).map((t,i)=>[t,i]));
+  const old=shuffle(cards.filter(c=>seen.has(c[0]))).sort((a,b)=>seen.get(a[0])-seen.get(b[0])),half=Math.ceil(old.length/2);
+  return[...shuffle(cards.filter(c=>!seen.has(c[0]))),...shuffle(old.slice(0,half)),...shuffle(old.slice(half))]};
+// Mix it up deals one card from every deck, in a new random deck order each lap,
+// so no deck repeats back to back and big or freshly played decks don't take over.
+const refill=()=>{
+  if(deck.id!=='all'){pile=order(deck.cards).reverse();return}
+  const decks=MIX.map(d=>order(d.cards)),used=new Set(),out=[];let last;
+  while(decks.some(d=>d.length)){
+    const lap=shuffle(decks.filter(d=>d.length));
+    if(lap.length>1&&lap[0]===last)lap.push(lap.shift());
+    for(const d of lap){let c;do c=d.shift();while(c&&used.has(c[0]));if(c){used.add(c[0]);out.push(c);last=d}}}
+  pile=out.reverse()};
+const next=()=>{
+  if(!pile.length)refill();
+  card=pile.pop();save('seen',[...load('seen',[]).filter(t=>t!==card[0]),card[0]]);
+  $('game').className='';say(card[0],card[1])};
+let busy=false,chosen=0;
+const start=async i=>{
+  if(busy)return;busy=true;chosen=i;try{await go(i)}finally{busy=false}};
+const go=async i=>{
+  deck=DECKS[i];
+  try{navigator.audioSession.type='playback'}catch{} // play even with the iPhone on silent
+  ac??=new(self.AudioContext||self.webkitAudioContext)();ac.resume?.();
+  if(touch&&load('flip',true)){
+    const t=await ensureTilt();
+    if(t==='again')return show('home');
+    if(t==='blocked'&&!told)return sheet(true)}
+  navigator.wakeLock?.request('screen').then(l=>lock=l).catch(()=>{});
+  log=[];refill();phase='ready';$('game').style.setProperty('--c',deck.c);$('game').className='';
+  $('clock').textContent='';$('score').textContent='';$('foot').hidden=true;show('game');layout();
+  say('Place on forehead',(deck.rule?deck.rule+' ':'')+(tiltOn?'Turn the phone sideways, screen facing your friends':'Turn the phone sideways, then tap the screen to start'));
+  setTimeout(()=>{try{Object.keys(SOUNDS).forEach(sound)}catch{}},50)}; // ready before the round, so time-up is instant
+const countdown=()=>{
+  if(phase!=='ready')return;phase='count';let n=3;
+  const step=()=>{if(n){say(String(n--));beep(440);timer=setTimeout(step,800)}else{beep(880,.3);begin()}};step()};
+const begin=()=>{
+  phase='play';armed=false;end=Date.now()+secs*1000;lastTick=secs;$('foot').hidden=tiltOn;$('score').textContent='0 right';next();tick();timer=setInterval(tick,100)};
+const tick=()=>{
+  const left=Math.max(0,Math.ceil((end-Date.now())/1000));$('clock').textContent=left;
+  if(left<lastTick&&left<=5&&left)beep(600,.08);lastTick=left;
+  if(!left)finish()};
+const answer=ok=>{
+  if(phase!=='play')return;phase='flash';log.push([card,ok]);
+  $('game').className=ok?'good':'pass';say(ok?'Correct!':'Pass');
+  if(ok){beep(660);beep(990,.2,.1)}else beep(220,.2);
+  $('score').textContent=log.filter(l=>l[1]).length+' right';
+  setTimeout(()=>{if(phase==='flash'){phase='play';next()}},650)};
+const finish=()=>{
+  if(phase==='play')log.push([card,null]);
+  clearInterval(timer);phase='end';alarm(log.filter(l=>l[1]).length);$('foot').hidden=true;$('game').className='over';say('Time’s up!');timer=setTimeout(results,2000)};
+const results=()=>{
+  phase='done';lock?.release?.();
+  const n=log.filter(l=>l[1]).length;$('total').textContent=n;
+  $('verdict').textContent=n===1?'card guessed':'cards guessed';
+  $('list').replaceChildren(...log.map(([c,ok])=>{const li=document.createElement('li');if(!ok)li.className='p';
+    for(const[t,x]of[['b',c[0]],['i',ok?'Correct':ok===false?'Passed':'Out of time'],['small',c[1]]]){const e=document.createElement(t);e.textContent=x;li.append(e)}return li}));
+  show('done')};
+$('decks').onclick=e=>{const b=e.target.closest('.deck');if(b)start(+b.dataset.i)};
+$('swipe').onclick=()=>{sheet(false);start(chosen)};
+$('again').onclick=()=>start(DECKS.indexOf(deck));
+$('back').onclick=()=>{phase='home';show('home')};
+$('quit').onclick=()=>{clearTimeout(timer);clearInterval(timer);lock?.release?.();phase='home';show('home')};
+$('bGood').onclick=()=>answer(true);$('bPass').onclick=()=>answer(false);
+
+// ---- swipe and keys
+let sx,sy,down=false;
+$('game').onpointerdown=e=>{down=!e.target.closest('button');sx=e.clientX;sy=e.clientY};
+$('game').onpointerup=e=>{
+  if(!down)return;down=false;
+  if(phase==='ready')return countdown();
+  const dx=e.clientX-sx,dy=e.clientY-sy,p=innerHeight>innerWidth;
+  const v=p?(rot===90?-dx:dx):dy,o=p?dy:dx; // v: movement toward the bottom of the card
+  if(Math.abs(v)>45&&Math.abs(v)>Math.abs(o))answer(v>0)};
+$('game').onpointercancel=()=>down=false;
+addEventListener('keydown',e=>{
+  if(phase==='ready'&&(e.key===' '||e.key==='Enter')){e.preventDefault();countdown()}
+  if(e.key==='ArrowDown'&&phase==='play'){e.preventDefault();answer(true)}
+  if(e.key==='ArrowUp'&&phase==='play'){e.preventDefault();answer(false)}
+  if(e.key==='Escape'&&!$('game').hidden)$('quit').click()});
+}
+</script>
+</body></html>
